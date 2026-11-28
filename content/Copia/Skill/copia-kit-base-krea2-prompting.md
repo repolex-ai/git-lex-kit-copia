@@ -105,6 +105,9 @@ Default: `photo realistic, reminiscent of <artist>, natural skin texture, subtle
 Name an artist, not a medium. Medium words (`oil on canvas`, `watercolour`, `ink`,
 `illustration`) override `photo realistic`. Use one only when the image should be that medium.
 
+In a painted style, the model may letter the names in capitals into a corner, as a signature or
+a title. Say what the edges hold instead: `plain unsigned canvas edges`.
+
 ## CROP
 
 One of `[13:16] portrait`, `[1:1] square` or `[16:13] landscape`, matching the `--aspect` the set is
