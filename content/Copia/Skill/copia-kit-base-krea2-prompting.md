@@ -53,6 +53,8 @@ One line per figure, labeled to match the subject. One woman is `WOMAN`; two are
 `WOMAN2`; two elephants are `ELEPHANT1` and `ELEPHANT2`.
 
 - Describe only what is visible: body, skin, hair, eyes, what is worn. Not what the figure is doing.
+- With two figures, a feature only one has (a tail, wings, horns) can move to the other. In the
+  other figure's line, say what it has in that place: `with two bare legs and two bare feet`.
 - To use a Being, put its name in capitals first, then its description:
   `WOMAN: MARA. MARA is a woman, slender, …`
 - To use an Outfit, write its name in capitals, then its description:
