@@ -107,6 +107,9 @@ Name an artist, not a medium. Medium words (`oil on canvas`, `watercolour`, `ink
 
 In a painted style, the model may letter the names in capitals into a corner, as a signature or
 a title. Say what the edges hold instead: `plain unsigned canvas edges`.
+A style whose originals carry printed captions (natural-history plates, posters, prints) will
+caption the picture with the names, whatever the edges are told. Prefer a painted style, or accept
+the caption.
 
 ## CROP
 
