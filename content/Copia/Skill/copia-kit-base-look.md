@@ -63,7 +63,9 @@ git lex create familiarlooknote <yyyymmdd>-<image id>
 ---
 copia.FamiliarLookNote.id: <copia/FamiliarLookNote/<yyyymmdd>-<image id>>
 copia.FamiliarLookNote.relatedToId: <pan/Image/<image id>>
-copia.FamiliarLookNote.lookSubstrate: "<your name>-on-<your model>"
+copia.FamiliarLookNote.lookSubstrate: "<your model>"
+copia.FamiliarLookNote.lookTimestamp: <now, for example 2026-11-28T03:40:00-08:00>
+copia.FamiliarLookNote.lookDescription: "<what is in the frame>"
 copia.FamiliarLookNote.lookTechnicalScore: 4
 copia.FamiliarLookNote.lookBeingMatchScore: 4
 copia.FamiliarLookNote.lookEmotiveScore: 3
@@ -72,9 +74,12 @@ copia.FamiliarLookNote.lookStandout: false
 copia.FamiliarLookNote.title: "<one line to recognise it by>"
 ---
 
-**Desc:** what is in the frame.
-
 **Note:** why it works or does not.
 ```
+
+- `lookSubstrate` is the model that looked, for example `claude-opus-5-5`.
+- `lookDescription` says only what is there. What it means goes in the body.
+- Leave `lookTechnicallySound` and `lookFeelsLikeBeing` empty: they are from an older yes/no look,
+  and the scores replace them.
 
 Run `git lex save` once when you finish.
