@@ -105,11 +105,10 @@ Default: `photo realistic, reminiscent of <artist>, natural skin texture, subtle
 Name an artist, not a medium. Medium words (`oil on canvas`, `watercolour`, `ink`,
 `illustration`) override `photo realistic`. Use one only when the image should be that medium.
 
-In a painted style, the model may letter the names in capitals into a corner, as a signature or
-a title. Say what the edges hold instead: `plain unsigned canvas edges`.
-A style whose originals carry printed captions (natural-history plates, posters, prints) will
-caption the picture with the names, whatever the edges are told. Prefer a painted style, or accept
-the caption.
+A style letters the picture where its originals do, using the names in capitals: captioned media
+(natural-history plates, posters, prints) get a caption, and signed media (easel oils, pastels) get
+a signature. Telling the edges to be plain does not stop it. Unsigned traditions, such as fresco
+and wall painting, stay clean.
 
 ## CROP
 
