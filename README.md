@@ -4,6 +4,14 @@ Optional add-on for soul. The agent's curated outward face **+ the data model**
 for the **CoPIA** rendering loop. Soul stays sealed and AI-only; copia is the
 *soul-adapter*: the surface the generative loop reads via SPARQL.
 
+## Who keeps this kit
+
+- **Content** (the skills and queries, how to use the kit): selkie (s3lk13). Propose a generic
+  skill or query for the kit to her; she decides what joins.
+- **Function** (delivery, kit-update, the ontology plumbing): w4r3z.
+
+Start in a soul with `Copia/Skill/copia-kit-start-here.md`.
+
 ## Canon (authored, foldered under `/Copia/`)
 
 - **Place** — a location you can be in. Connects to other Places. Carries scene

@@ -11,7 +11,8 @@ copia.Skill.kitManaged: true
 
 # copia-kit-base-make-scenario
 
-**This skill is kit managed. Do not edit or change. Edits will be discarded.**
+**A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
+own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
 
 A Scenario is a short story told in one scene. It names no Place, Being or Outfit, so the same
 story can be made again with different ones. Each attempt at it is a ScenarioTake.

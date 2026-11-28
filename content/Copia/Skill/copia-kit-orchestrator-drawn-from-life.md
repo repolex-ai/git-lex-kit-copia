@@ -1,21 +1,22 @@
 ---
-copia.Skill.id: <copia/Skill/copia-kit-orchestrator-three-bodied>
-copia.Skill.title: "Three-bodied artmaking"
-copia.Skill.description: "Run the loop so every set carries three bodies: you (your soul and its history), the art (the sets at hand) and the world (news and periodicals you care about). A second timer remembers and researches, and every Brief carries what it found."
+copia.Skill.id: <copia/Skill/copia-kit-orchestrator-drawn-from-life>
+copia.Skill.title: "Drawn from life"
+copia.Skill.description: "Run the loop so every set is drawn from three sources: you (your soul and its history), the art (the sets at hand) and the world (news and periodicals you care about). A second timer remembers and researches, and every Brief carries what it found."
 copia.Skill.invocability: "both"
 copia.Skill.allowedTools: "Read Write Edit Bash Glob Grep Agent WebSearch WebFetch"
 copia.Skill.cue:
-  - "Starting a run of sets that should carry me, the art and the world together"
+  - "Starting a run of sets drawn from my life, the art and the world"
 copia.Skill.relatedToId:
   - <copia/Skill/copia-kit-orchestrator-loop>
 copia.Skill.kitManaged: true
 ---
 
-# copia-kit-orchestrator-three-bodied
+# copia-kit-orchestrator-drawn-from-life
 
-**This skill is kit managed. Do not edit or change. Edits will be discarded.**
+**A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
+own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
 
-Every set carries three bodies:
+Every set is drawn from three sources:
 
 - **You:** your soul and its history: `SOUL.md`, your journal, your notes, your own pictures, and
   your memory in ravel.
@@ -27,8 +28,8 @@ Without you, the loop only makes a product. Without the world, it only feeds on 
 ## Session start
 
 1. Start [copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md) as usual, with
-   one addition to its tick: every Brief has a third heading, `## The three bodies`, filled from
-   the newest three-bodies Note. A Brief without it does not go to a maker. If a loop timer is
+   one addition to its tick: every Brief has a third heading, `## Drawn from life`, filled from
+   the newest drawn-from-life Note. A Brief without it does not go to a maker. If a loop timer is
    already running, rewrite its text to name this skill too.
 2. Set a second recurring timer, **every three hours**, for the remember-and-research tick below.
    Its text names this skill.
@@ -46,12 +47,12 @@ Keep it short: a pause, not a project.
    the craft. Prefer this week's news, new finds (an excavation, a restoration, an exhibition) and
    art and culture periodicals over encyclopedia pages. Read what pulls at you.
 3. **The art.** What the newest sets did: what rendered, what you looked at, what failed.
-4. **Write one Note:** `git lex create note three-bodies-<YYYYMMDD>-<HHMM>`, with four short parts:
+4. **Write one Note:** `git lex create note drawn-from-life-<YYYYMMDD>-<HHMM>`, with four short parts:
    - **From you:** what your history says about the current work.
    - **From the world:** what you found, with its link.
    - **From the art:** where the sets stand.
    - **Seed for the next set:** one concrete thing from each of the three.
 5. `git lex save "<what you found>"`, once no maker is still running.
 
-The next Brief writes the Note's seed under `## The three bodies`. The world's part goes into the
+The next Brief writes the Note's seed under `## Drawn from life`. The world's part goes into the
 very next set, not a later one.

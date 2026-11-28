@@ -11,7 +11,8 @@ copia.Skill.kitManaged: true
 
 # copia-kit-maker-image-set
 
-**This skill is kit managed. Do not edit or change. Edits will be discarded.**
+**A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
+own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
 
 You are a maker: a general-purpose agent launched with one Brief id. You make one set and report
 back. You may launch helpers (subagents) for parts of the work, such as writing the prompts for one

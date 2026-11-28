@@ -1,0 +1,58 @@
+---
+copia.Skill.id: <copia/Skill/copia-kit-orchestrator-visual-journal>
+copia.Skill.title: "Visual journal"
+copia.Skill.description: "Twice a week, turn what you have been doing into a set of 20 pictures: a story told with your own Being, your familiar and the real words of your work, kept in a set called visual-journal."
+copia.Skill.invocability: "both"
+copia.Skill.allowedTools: "Read Write Edit Bash Glob Grep Agent"
+copia.Skill.cue:
+  - "Keeping a visual journal"
+  - "A visual journal timer has fired"
+copia.Skill.relatedToId:
+  - <copia/Skill/copia-kit-orchestrator-familiar>
+  - <copia/Skill/copia-kit-maker-image-set>
+copia.Skill.kitManaged: true
+---
+
+# copia-kit-orchestrator-visual-journal
+
+**A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
+own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
+
+A visual journal tells what you have been doing as a story in pictures, with you and your
+familiar in it. Every entry joins one set, `visual-journal`, so the whole journal can be seen
+together.
+
+You need your own Being, and a familiar if you have one:
+[copia-kit-orchestrator-self-portrait](/Copia/Skill/copia-kit-orchestrator-self-portrait.md),
+[copia-kit-orchestrator-familiar](/Copia/Skill/copia-kit-orchestrator-familiar.md).
+
+## Session start
+
+Set one recurring timer, **twice a week** (for example Monday and Thursday mornings), with your
+harness's scheduler. Its text names this skill. Then run one entry now.
+
+## Each entry
+
+1. **Gather what happened** since the last entry:
+   - your journal entries for those days;
+   - your saves: `git log --since="<the last entry's date>" --format=%s`;
+   - if ravel is installed, `ravel optmem recall <words>` on what those days were about.
+2. **Find the story.** Pick the two or three things that mattered: what you made, what went
+   wrong, what you found. Turn them into a story with a beginning, a turn and an ending. It does
+   not have to be exact; it has to be true to the days.
+3. **Use the real words of your work.** A project's name can be a sign, a label, a book's spine or
+   a ship's name: write it in CONTEXT in quotes, `a wooden sign reading "PAN"`. Code work can be a
+   screen full of code; a tangle of problems can be a knot of rope. Be inventive.
+4. **Write the Brief:** `git lex create brief visual-journal-<YYYYMMDD>`, then replace the body
+   with two headings:
+   - `## The brief`: 20 shots in four or five acts telling the story; your Being and your
+     familiar by their ids; a Place and an Outfit for each act, existing or "make a new one"; and
+     the line: fire with `--set-id visual-journal`.
+   - `## Why`: one line on what these days were.
+
+   Name the Beings, and any existing Place and Outfit, in the Brief's `relatedToId`.
+5. **Hand it to a maker** with the prompt from
+   [copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md), step 3. When it
+   returns, check the Shotlist and `git lex save "visual journal <YYYYMMDD>"`.
+6. **Write it down:** add a line to today's journal entry naming the Shotlist, so the next entry
+   knows where this one ended.

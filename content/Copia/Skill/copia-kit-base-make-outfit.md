@@ -11,7 +11,8 @@ copia.Skill.kitManaged: true
 
 # copia-kit-base-make-outfit
 
-**This skill is kit managed. Do not edit or change. Edits will be discarded.**
+**A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
+own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
 
 An Outfit is a named set of garments worn together. Each garment is its own Item.
 

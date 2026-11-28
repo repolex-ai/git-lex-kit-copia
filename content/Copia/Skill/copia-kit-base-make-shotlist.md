@@ -12,7 +12,8 @@ copia.Skill.kitManaged: true
 
 # copia-kit-base-make-shotlist
 
-**This skill is kit managed. Do not edit or change. Edits will be discarded.**
+**A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
+own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
 
 A Shotlist is the list of prompts for one set, one shot per line. Every Shotlist names the Brief
 it was written from.
