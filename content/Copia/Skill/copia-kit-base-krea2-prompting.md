@@ -107,8 +107,8 @@ Name an artist, not a medium. Medium words (`oil on canvas`, `watercolour`, `ink
 
 A style letters the picture where its originals do, using the names in capitals: captioned media
 (natural-history plates, posters, prints) get a caption, and signed media (easel oils, pastels) get
-a signature. Telling the edges to be plain does not stop it. Unsigned traditions, such as fresco
-and wall painting, stay clean.
+a signature. Telling the edges to be plain does not stop it. Unsigned traditions, such as fresco,
+wall painting and floor mosaic, stay clean.
 
 ## CROP
 
