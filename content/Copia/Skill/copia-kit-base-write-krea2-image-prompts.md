@@ -57,7 +57,8 @@ Two of a kind are numbered: `WOMAN1` and `WOMAN2`; a woman and an owl are `WOMAN
 - With two figures, a feature only one has (a tail, wings, horns) can move to the other. In the
   other figure's line, say what it has in that place: `with two bare legs and two bare feet`.
 - To use a Being, put its name in capitals first, then its description:
-  `WOMAN: MARA. MARA is a woman, slender, …`
+  `WOMAN: MARA. MARA is a woman, slender, …`. Everywhere after the figure line, use the label:
+  `WOMAN is holding the cup`, not `MARA is holding the cup`.
 - To use an Outfit, write its name in capitals, then its description:
   `WOMAN: MARA. MARA is a woman, …, wearing THE LINEN DRESS, a loose white linen dress …`
 - An Item has no name in capitals: write its description in plain words where it is worn or
@@ -91,7 +92,8 @@ The action, what each figure is touching, and each face's expression.
 
 ## COMPOSITION
 
-Lens, position and framing, in four short fragments or fewer: *85mm lens, from above, close-up.*
+Lens, position and framing, in four short fragments or fewer, plus one facing for each figure:
+*85mm lens, from above, close-up, WOMAN facing left, OWL facing the viewer.*
 
 - Default to close-up.
 - Say which way each figure is facing. To show one side of a face or body, name it: *three-quarter
