@@ -12,7 +12,7 @@
 <https://repolex.ai/ontology/copia> a owl:Ontology ;
     rdfs:label "Copia Kit Ontology" ;
     rdfs:comment "The agent's curated outward face + the CoPIA render data model. Soul-adapter. Optional add-on for soul." ;
-    owl:versionInfo "0.48.5" ;
+    owl:versionInfo "0.48.6" ;
     owl:imports <https://repolex.ai/ontology/soul/> .
 
 copia:AffordanceValue a rdfs:Datatype ;
@@ -940,7 +940,7 @@ copia:Scenario a owl:Class ;
 What happens, in three or four sentences. No room and no furniture - a Scenario is scene-independent, and naming a place here forks the story instead of the take.
 
 ## The acts
-The story in order, one line per act. An act is one skill run, roughly 24 to 30 shots.
+The story in order, one line per act, with the number of shots in each.
 
 ## What a scene must provide
 What a room must have for this story to be possible at all - a doorway to glance toward, layers that can come off. Without this, a story that failed and a room that could not carry it look identical.

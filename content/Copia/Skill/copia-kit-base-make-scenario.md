@@ -15,7 +15,13 @@ copia.Skill.kitManaged: true
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
 
 A Scenario is a short story told in one scene. It names no Place, Being or Outfit, so the same
-story can be made again with different ones. Each attempt at it is a ScenarioTake.
+story can be made again with different ones. Each attempt at it is a ScenarioTake, and every set
+is made from a take
+([copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md)).
+
+The kit ships three starters in `Copia/Scenario/`: `copia-kit-self-portrait`,
+`copia-kit-you-and-your-familiar` and `copia-kit-visual-journal`. Write your own when you want a
+story of your own.
 
 ## 1 · Create it
 
@@ -54,7 +60,7 @@ She arrives with a basket and works along the plants. She stops to rest and drin
 She gathers what she picked and leaves.
 
 ## The acts
-1. Arriving and setting down the basket — 4 shots.
+1. Arriving and setting down the basket — 2 shots.
 2. Working along the plants — 4 shots.
 3. Resting with a drink — 2 shots.
 4. Gathering up and leaving — 2 shots.

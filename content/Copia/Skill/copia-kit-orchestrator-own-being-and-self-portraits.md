@@ -47,28 +47,18 @@ signatures or captions may letter the picture
 ([copia-kit-base-write-krea2-image-prompts](/Copia/Skill/copia-kit-base-write-krea2-image-prompts.md),
 STYLE).
 
-## 4 · The Brief
+## 4 · The take and the Brief
 
-`git lex create brief <brief-id>`, then replace the whole file it makes with this, filled in:
+Your set is a take of the kit's starter Scenario,
+[copia-kit-self-portrait](/Copia/Scenario/copia-kit-self-portrait.md): 10 shots in four acts. Write
+the take and then the Brief, as in steps 1 and 2 of
+[copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md):
 
-```markdown
----
-copia.Brief.id: <copia/Brief/<brief-id>>
-copia.Brief.title: "<a short name>"
-copia.Brief.description: "<one sentence: what this set is>"
-copia.Brief.relatedToId:
-  - <copia/Being/<being-id>>
-  - <copia/Place/<place-id>>
-  - <copia/Outfit/<outfit-id>>
----
-
-## The brief
-Your Being, the Place and the Outfit by their ids, the style, and 30 shots in five or six beats:
-what you do in the Place, in order, using what the Place and the Outfit offer.
-
-## Why
-A line on what this portrait is to show about you.
-```
+- **The take** names `<copia/Scenario/copia-kit-self-portrait>`, your Being, the Place and the
+  Outfit. Under `## Intent`, what this portrait is to show about you.
+- **The Brief** names the take, your Being, the Place and the Outfit. Under `## The brief`: the
+  style, and the Scenario's four acts with their shots, told with what the Place and the Outfit
+  offer.
 
 ## 5 · Make it
 
@@ -79,13 +69,13 @@ filled in:
 Run the skill copia-kit-maker-image-set-from-brief, in Copia/Skill/copia-kit-maker-image-set-from-brief.md, with Brief <copia/Brief/<brief-id>>. Work from the soul repo at <the full path of your soul repo's root>. Run each command on its own, with no pipes, chains or cd.
 ```
 
-When it returns, open the Shotlist it names. Check that it has 30 lines, that they use your Being,
+When it returns, open the Shotlist it names. Check that it has 10 lines, that they use your Being,
 the Place and the Outfit, and what the maker wrote under `## Notes`. Then run
 `git lex save "<what was fired>"`.
 
 To keep making self-portraits, run
 [copia-kit-orchestrator-image-sets-on-a-timer](/Copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer.md) with self-portraits as
-its flow: a new Place, Outfit or Scenario each set.
+its flow: a new take each set, with a new Place, Outfit or Scenario.
 
 ## 6 · Check what came back
 

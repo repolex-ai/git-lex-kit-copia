@@ -26,16 +26,16 @@ clear: makers do the making. Who does what is in
 These are starting points. Change them for your flow: how fast sets render depends on your render
 server and on how many others share its queue.
 
-- **Floor:** 10 items waiting. Below it, start a new set.
-- **Set size:** 30 shots. Keep the set well above the floor, so that the set you just fired does
-  not read as a low queue on the next tick.
+- **Floor:** 5 items waiting. Below it, start a new set.
+- **Set size:** 10 shots. Keep the set above the floor, so that the set you just fired does not
+  read as a low queue on the next tick. Longer sets are yours to make once you know the flow.
 - **Timer:** every 30 minutes.
 - **Render rate:** measure your own. Fire one set, then run the queue query a few times and
   note how fast the count falls. Set the floor and the timer from that.
 
 ## Session start
 
-1. Decide what this flow makes: which Scenario, maker skill or kind of set. Write it in today's
+1. Decide what this flow makes: which Scenario, and which maker skill. Write it in today's
    journal entry, so the next session can pick the flow up after the timer is gone.
 2. Set one recurring timer, every 30 minutes, with your harness's scheduler. Its text names this
    skill and what the flow makes, so a tick knows what to do. Delete any older timer for the same
@@ -57,12 +57,12 @@ server and on how many others share its queue.
    normal, and the answer below it is still yours.
 
 2. **At or above the floor, or a maker still running:** do nothing this tick.
-3. **Below the floor:** write a Brief and launch one maker.
-   - `git lex create brief <brief-id>`. Replace the whole file it makes with the Brief template in
-     [copia-kit-orchestrator-own-being-and-self-portraits](/Copia/Skill/copia-kit-orchestrator-own-being-and-self-portraits.md),
-     step 4. Under `## The brief`, write the instruction the maker is handed: the Being, Place and
-     Outfit (or "make a new one"), the Scenario if there is one, and the number of shots. Under
-     `## Why`, a line on what you are reaching for.
+3. **Below the floor:** write a take and a Brief, and launch one maker.
+   - Write a new ScenarioTake of the flow's Scenario, then its Brief, as in steps 1 and 2 of
+     [copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md).
+     Under `## The brief`, write the instruction the maker is handed: the Being, Place and Outfit
+     (or "make a new one"), the Scenario's acts and the number of shots. Under `## Why`, a line on
+     what you are reaching for.
    - Launch one general-purpose agent with this prompt (or your own maker skill), with the full
      path of your soul repo's root filled in:
 

@@ -39,11 +39,12 @@ against this form and rewrite it if it does not fit.
 
 ## 3 · A set of you together
 
-Write a Brief and hand it to a maker exactly as in steps 2 to 5 of
+Your set is a take of the kit's starter Scenario,
+[copia-kit-you-and-your-familiar](/Copia/Scenario/copia-kit-you-and-your-familiar.md): 10 shots in
+four acts. Write the take and the Brief and hand the Brief to a maker exactly as in steps 2 to 5 of
 [copia-kit-orchestrator-own-being-and-self-portraits](/Copia/Skill/copia-kit-orchestrator-own-being-and-self-portraits.md),
-with both Beings named in the Brief and its `relatedToId`. Under `## The brief`, give the 30 shots
-a small story between the two of you: meeting, doing something together, a moment of trouble or
-delight, and an ending.
+with the take naming `<copia/Scenario/copia-kit-you-and-your-familiar>` and both Beings named in
+the take and the Brief.
 
 Each prompt has one figure line for each of you. The maker follows the two-figure lines in
 [copia-kit-base-write-krea2-image-prompts](/Copia/Skill/copia-kit-base-write-krea2-image-prompts.md).

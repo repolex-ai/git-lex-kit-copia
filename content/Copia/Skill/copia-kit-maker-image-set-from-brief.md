@@ -25,21 +25,27 @@ act; give each one the Brief id and exactly what to return.
 
 ## 1 · Read the Brief
 
-Open `Copia/Brief/<brief-id>.md`. Do what it says. Where it leaves a choice open, choose, and
-write the choice under `## Notes` in the Shotlist.
+Open `Copia/Brief/<brief-id>.md`, then the ScenarioTake its `relatedToId` names and that take's
+Scenario. Do what the Brief says, act by act as the Scenario tells the story. Where it leaves a
+choice open, choose, and write the choice under `## Notes` in the Shotlist.
+
+If the Brief names no ScenarioTake, or the take names no Scenario, stop and report it: nothing is
+fired without the whole chain
+([copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md)).
 
 ## 2 · Gather the objects
 
 Read the Being, Place and Outfit the Brief names, in full. If one exists but a field the prompts
 need is empty (a name or a description), fill that field and list it in your report. If the Brief
-asks for a new one, or names one that does not exist (`coquette list`), make it with
+asks for a new one, or names one that does not exist (`coquette list`), make it, and add it to the
+`relatedToId` of both the take and the Brief. Make it with
 [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md),
 [copia-kit-base-make-place](/Copia/Skill/copia-kit-base-make-place.md) or
 [copia-kit-base-make-outfit](/Copia/Skill/copia-kit-base-make-outfit.md).
 
 ## 3 · Write and fire the Shotlist
 
-Follow [copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md), steps 2 to 6, with
+Follow [copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md), steps 3 to 7, with
 each prompt written by [copia-kit-base-write-krea2-image-prompts](/Copia/Skill/copia-kit-base-write-krea2-image-prompts.md)
 (or [copia-kit-base-write-ltx-clip-prompts](/Copia/Skill/copia-kit-base-write-ltx-clip-prompts.md) for a video list). Its
 `relatedToId` names the Brief.

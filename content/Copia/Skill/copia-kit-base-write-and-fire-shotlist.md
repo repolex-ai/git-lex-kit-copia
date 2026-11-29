@@ -1,7 +1,7 @@
 ---
 copia.Skill.id: <copia/Skill/copia-kit-base-write-and-fire-shotlist>
 copia.Skill.title: "Make a Shotlist"
-copia.Skill.description: "How to write a Brief and a Shotlist, image or video, and fire it with coquette."
+copia.Skill.description: "How to write a ScenarioTake, a Brief and a Shotlist, image or video, and fire it with coquette."
 copia.Skill.invocability: "both"
 copia.Skill.allowedTools: "Read Write Edit Bash Glob Grep"
 copia.Skill.cue:
@@ -15,31 +15,89 @@ copia.Skill.kitManaged: true
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
 
-A Shotlist is the list of prompts for one set, one shot per line. Every Shotlist names the Brief
-it was written from.
+A Shotlist is the list of prompts for one set, one shot per line.
 
-## 1 · Write the Brief
+**Every set is traceable.** It comes from a Scenario, through a ScenarioTake and a Brief, and each
+document names the one before it in `relatedToId`:
+
+| document | its `relatedToId` names |
+|---|---|
+| ScenarioTake | the Scenario, one Place, every Being and every Outfit it uses |
+| Brief | the ScenarioTake, and the same Beings, Place and Outfits |
+| Shotlist | the Brief |
+
+Nothing is fired until all four exist and link each other. Anyone can then answer, for any
+picture, which story it came from and what was asked.
+
+## 1 · Write the take
+
+A ScenarioTake is one attempt at a Scenario, written before anything is fired. Use an existing
+Scenario (`Copia/Scenario/`; the kit ships three starters) or write one with
+[copia-kit-base-make-scenario](/Copia/Skill/copia-kit-base-make-scenario.md).
+
+```bash
+git lex create scenariotake <take-id>
+```
+
+```markdown
+---
+copia.ScenarioTake.id: <copia/ScenarioTake/<take-id>>
+copia.ScenarioTake.title: "<a short name>"
+copia.ScenarioTake.relatedToId:
+  - <copia/Scenario/<scenario-id>>
+  - <copia/Being/<being-id>>
+  - <copia/Place/<place-id>>
+  - <copia/Outfit/<outfit-id>>
+---
+
+## Intent
+What this take is reaching for.
+
+## Prediction
+What you expect to land, and what you think is risky.
+```
+
+## 2 · Write the Brief
 
 ```bash
 git lex create brief <brief-id>
 ```
 
-Replace the body it makes with two headings. Under `## The brief`, write the instruction for the
-set: the Being, Place and Outfit, the number of shots, and the acts if it follows a Scenario. Under `## Why`, a line on what you are reaching for.
-A maker is handed a Brief that already exists and skips this step.
+Replace the file it makes with this, filled in:
 
-## 2 · Plan the shots
+```markdown
+---
+copia.Brief.id: <copia/Brief/<brief-id>>
+copia.Brief.title: "<a short name>"
+copia.Brief.relatedToId:
+  - <copia/ScenarioTake/<take-id>>
+  - <copia/Being/<being-id>>
+  - <copia/Place/<place-id>>
+  - <copia/Outfit/<outfit-id>>
+---
 
-Divide the shots evenly across the acts or beats. Within a beat, change one thing per shot: the
-pose, the action, the facing or the crop. Keep the camera position steady within a beat, and across
-the set unless the Brief moves through the Place.
+## The brief
+The instruction for the set: the take, the Being, Place and Outfit, and the Scenario's acts with
+their shots, 10 in all unless you choose otherwise.
 
-## 3 · Write the prompts
+## Why
+A line on what you are reaching for.
+```
+
+A maker is handed a Brief that already exists and skips steps 1 and 2.
+
+## 3 · Plan the shots
+
+Give each act of the Scenario the shots the Brief names. Within an act, change one thing per
+shot: the pose, the action, the facing or the crop. Keep the camera position steady within an act,
+and across the set unless the Brief moves through the Place.
+
+## 4 · Write the prompts
 
 Image prompts follow [copia-kit-base-write-krea2-image-prompts](/Copia/Skill/copia-kit-base-write-krea2-image-prompts.md);
 clip prompts follow [copia-kit-base-write-ltx-clip-prompts](/Copia/Skill/copia-kit-base-write-ltx-clip-prompts.md).
 
-## 4 · Create the Shotlist
+## 5 · Create the Shotlist
 
 ```bash
 git lex create shotlist <shotlist-id>
@@ -78,13 +136,13 @@ Under `## Notes`, anything about this firing: what departed from the Brief, and 
 `git lex create` writes more fields than the example shows. Fill the ones above; the others can
 stay empty.
 
-## 5 · Read it back
+## 6 · Read it back
 
 Read the whole list from the top. Check that each shot follows from the one before, and fix any
 line that jumps. Check each line against the prompt skill's rules (labels, never pronouns) and fix
 it now: Notes are for choices made, not for work still to do.
 
-## 6 · Fire it
+## 7 · Fire it
 
 From the repo root, do a dry run first. It prints one line per shot and ends with how many would
 be sent: check that it is the number of lines you wrote. Use `-n --json` only to inspect a line's
@@ -104,7 +162,7 @@ Then the same command without `-n`. The same command fires a video list.
 - The whole list renders with one seed. That keeps a Being's face the same across the set; the
   variety comes from the lines.
 
-## 7 · Save
+## 8 · Save
 
 ```bash
 git lex save "fired <shotlist-id>"

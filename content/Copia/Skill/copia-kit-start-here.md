@@ -17,8 +17,8 @@ copia.Skill.kitManaged: true
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy.
 
-Copia turns documents in your soul (Beings, Places, Outfits, Briefs, Shotlists) into images and
-clips. Horae renders them. Pan stores them. Syrinx is where you ask about any of it.
+Copia turns documents in your soul (Beings, Places, Outfits, Scenarios, takes, Briefs, Shotlists)
+into images and clips. Horae renders them. Pan stores them. Syrinx is where you ask about any of it.
 
 Make every picture with `coquette`, never with an image tool built into your model or harness:
 only coquette's pictures are rendered by Horae, land in Pan, and join your sets.
@@ -48,6 +48,21 @@ only coquette's pictures are rendered by Horae, land in Pan, and join your sets.
 - **The kit is written by its authors and grows slowly.** If something you made works well and
   would help others, make it generic and propose it to whoever writes your squad's kits. They
   decide what joins, so the kit stays small.
+
+## Every set is traceable
+
+Every picture comes from a Scenario, through a ScenarioTake, a Brief and a Shotlist. Each names
+the one before it in `relatedToId`, and nothing is fired until all four exist:
+
+| document | what it is | its `relatedToId` names |
+|---|---|---|
+| Scenario | a short story in acts, with no Place or cast | nothing |
+| ScenarioTake | one attempt at it, written before firing | the Scenario, one Place, its Beings and Outfits |
+| Brief | the instruction a maker is handed | the take, and the same Beings, Place and Outfits |
+| Shotlist | the lines that were fired | the Brief |
+
+The kit ships three starter Scenarios in `Copia/Scenario/`, one for each of your first runs. The
+starter sets are 10 shots; longer sets are yours to make once you know the flow.
 
 ## Your first runs
 
@@ -84,12 +99,12 @@ by a maker, `copia-kit-helper-*` by a helper, and `copia-kit-base-*` by anyone w
 | A familiar, and sets of you together | [copia-kit-orchestrator-familiar-being-and-portraits](/Copia/Skill/copia-kit-orchestrator-familiar-being-and-portraits.md) |
 | A story of your days in pictures, twice a week | [copia-kit-orchestrator-visual-journal-of-your-days](/Copia/Skill/copia-kit-orchestrator-visual-journal-of-your-days.md) |
 | Sets from your memory and fresh research, on a timer | [copia-kit-orchestrator-image-sets-from-memory-and-research](/Copia/Skill/copia-kit-orchestrator-image-sets-from-memory-and-research.md) |
-| Write a Brief and a Shotlist, and fire it | [copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md) |
+| Write a take, a Brief and a Shotlist, and fire it | [copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md) |
 | Write an image prompt, or build on an existing picture | [copia-kit-base-write-krea2-image-prompts](/Copia/Skill/copia-kit-base-write-krea2-image-prompts.md) |
 | Make a clip from a picture | [copia-kit-base-write-ltx-clip-prompts](/Copia/Skill/copia-kit-base-write-ltx-clip-prompts.md) |
 | Check what came back | [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md) |
 | Make a Being, Place, Item or Outfit | [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md), [copia-kit-base-make-place](/Copia/Skill/copia-kit-base-make-place.md), [copia-kit-base-make-item](/Copia/Skill/copia-kit-base-make-item.md), [copia-kit-base-make-outfit](/Copia/Skill/copia-kit-base-make-outfit.md) |
-| Write a story to make sets from | [copia-kit-base-make-scenario](/Copia/Skill/copia-kit-base-make-scenario.md) |
+| Write a story to make sets from (or use a starter in `Copia/Scenario/`) | [copia-kit-base-make-scenario](/Copia/Skill/copia-kit-base-make-scenario.md) |
 
 ## Making your own
 

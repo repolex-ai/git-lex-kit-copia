@@ -1,7 +1,7 @@
 ---
 copia.Skill.id: <copia/Skill/copia-kit-orchestrator-visual-journal-of-your-days>
 copia.Skill.title: "Visual journal"
-copia.Skill.description: "Twice a week, turn what you have been doing into a set of 20 pictures: a story told with your own Being, your familiar and the real words of your work, kept in a set called visual-journal."
+copia.Skill.description: "Twice a week, turn what you have been doing into a set of 10 pictures: a story told with your own Being, your familiar and the real words of your work, kept in a set called visual-journal."
 copia.Skill.invocability: "both"
 copia.Skill.allowedTools: "Read Write Edit Bash Glob Grep Agent"
 copia.Skill.cue:
@@ -47,14 +47,17 @@ whenever you sit down to it.
    a ship's name: write it in CONTEXT in quotes, `a wooden sign reading "PAN"`. Code work can be a
    screen full of code; a tangle of problems can be a knot of rope. Be inventive. Put one or two
    words in a shot, not more: one or two render exactly, five in a row come out garbled.
-4. **Write the Brief:** `git lex create brief visual-journal-<YYYYMMDD>`, then replace the body
-   with two headings:
-   - `## The brief`: 20 shots in four or five acts telling the story; your Being and your
-     familiar by their ids; a Place and an Outfit for each act, existing or "make a new one"; and
-     the line: fire with `--set-id visual-journal`.
-   - `## Why`: one line on what these days were.
-
-   Name the Beings, and any existing Place and Outfit, in the Brief's `relatedToId`.
+4. **Write the take and the Brief,** as in steps 1 and 2 of
+   [copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md).
+   Each entry is a take of the kit's starter Scenario,
+   [copia-kit-visual-journal](/Copia/Scenario/copia-kit-visual-journal.md): 10 shots in four acts.
+   - **The take**, `visual-journal-<YYYYMMDD>`, names `<copia/Scenario/copia-kit-visual-journal>`,
+     your Being and your familiar, one Place and the Outfit. Make the Place and the Outfit first if
+     they are new. Under `## Intent`, the story you found.
+   - **The Brief**, `visual-journal-<YYYYMMDD>`, names the take and the same Beings, Place and
+     Outfit. Under `## The brief`: the four acts with their shots, the real words for each, and
+     the line: fire with `--set-id visual-journal`. Under `## Why`: one line on what these days
+     were.
 5. **Hand it to a maker** with the prompt from
    [copia-kit-orchestrator-image-sets-on-a-timer](/Copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer.md), step 3. When it
    returns, check the Shotlist and `git lex save "visual journal <YYYYMMDD>"`.
