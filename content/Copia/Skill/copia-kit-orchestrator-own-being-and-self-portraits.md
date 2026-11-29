@@ -87,8 +87,8 @@ To keep making self-portraits, run
 [copia-kit-orchestrator-image-sets-on-a-timer](/Copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer.md) with self-portraits as
 its flow: a new Place, Outfit or Scenario each set.
 
-## 6 · Look
+## 6 · Check what came back
 
-When the images have rendered, look at them with
+When the images have rendered, check them with
 [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md). The set id is the Shotlist id. If they
 do not look like you, change your Being's description and make the next set.

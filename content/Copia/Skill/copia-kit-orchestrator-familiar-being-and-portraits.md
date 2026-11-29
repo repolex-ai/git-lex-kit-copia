@@ -48,7 +48,7 @@ delight, and an ending.
 Each prompt has one figure line for each of you. The maker follows the two-figure lines in
 [copia-kit-base-write-krea2-image-prompts](/Copia/Skill/copia-kit-base-write-krea2-image-prompts.md).
 
-## 4 · Look
+## 4 · Check what came back
 
-Look at the set with [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md). If your familiar
+Check the set with [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md). If your familiar
 does not look like itself, change its description and make the next set.

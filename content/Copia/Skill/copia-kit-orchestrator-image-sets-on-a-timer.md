@@ -75,7 +75,7 @@ server and on how many others share its queue.
    line: the set id and how many lines were sent. The maker's choices and problems stay in the
    Shotlist's Notes.
 
-## Looking
+## Checking what came back
 
-Look at what came back with [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md), when you choose to.
+Check what came back with [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md), when you choose to.
 Looking is not part of the tick.

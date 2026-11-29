@@ -1,7 +1,7 @@
 ---
 copia.Skill.id: <copia/Skill/copia-kit-base-look-at-and-score-images>
 copia.Skill.title: "Look at an image"
-copia.Skill.description: "How to find the images in a set, open one, score it, and record a FamiliarLookNote."
+copia.Skill.description: "How to judge the images in a set from what Pan already knows about them, open one or two only when that cannot answer, score them, and record a FamiliarLookNote."
 copia.Skill.invocability: "both"
 copia.Skill.allowedTools: "Read Write Edit Bash"
 copia.Skill.cue:
@@ -19,6 +19,12 @@ own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-her
 
 If you have a rule to ask before looking at images, follow it first: ask, and look only after a
 yes.
+
+**The data first, then looking.** Pan's own models read every image a minute or more after it is
+made: captions, the objects in it, camera, framing, which way the figure faces, pose, expression,
+mood, light and style. Most decisions can be made from that, by any model, without opening a
+picture. Open an image only when the data cannot answer, and never a whole set: not every model can
+see images, and an image shown to a model is shared with it, so share as few as you can.
 
 ## The look budget
 
@@ -41,20 +47,22 @@ The images in a set, with any rating and caption:
 syrinx query '<copia/Query/copia-kit-images-in-set>' set=pan/ImageSet/<set-id>
 ```
 
-## 2 · Open one
+## 2 · Read its data, then open one or two
 
-Every image is reached through Pan by its id, never through a folder on disk. Pan serves the
-picture at `/pan/media/<id>`, and a small one at `/pan/media/<id>/thumbnail`, on pand's address
-(`http://127.0.0.1:7401` by default).
-
-Look at the whole set small first, through the thumbnails. Then open at full size, one at a time,
-the one or two you want to judge.
-
-Its caption and the prompt that made it:
+First read each image's data:
 
 ```bash
 syrinx query '<copia/Query/copia-kit-image-information>' image=pan/Image/<id>
 ```
+
+Its captions, objects, framing, facing, expression and light say whether the prompt came out. Its
+scores are provisional: read their critiques, do not rank by them. If `?ready` is empty, Pan has
+not read the image yet; wait and run it again.
+
+Then, if a question is still open, choose the one or two images that will answer it and open only
+those. Every image is reached through Pan by its id, never through a folder on disk: Pan serves it
+at `/pan/media/<id>` on pand's address (`http://127.0.0.1:7401` by default). Do not scan a set
+through thumbnails; a thumbnail is a look too.
 
 To make anything from an image (a clip, a new picture built on it), pass its Pan id. Horae fetches
 the picture from Pan itself.
@@ -73,7 +81,7 @@ Score each axis from 1 to 5: 5 emphatic yes, 4 yes, 3 neutral, 2 no, 1 emphatic 
 
 ## 4 · Record
 
-Every image you score gets a note. Looking over the thumbnails needs none.
+Every image you open gets a note.
 
 ```bash
 git lex create familiarlooknote <yyyymmdd>-<image id>
