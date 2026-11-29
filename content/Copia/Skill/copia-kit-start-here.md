@@ -33,6 +33,8 @@ only coquette's pictures are rendered by Horae, land in Pan, and join your sets.
 - **Then you make them yours.** When a skill stops fitting, copy it and change the copy (see
   **Making your own** below). Keep using Briefs, Shotlists and the class folders in your copies, so
   your work stays tagged and findable.
+- **`git lex create` writes every field, each with a comment.** Fill the fields you need; you may
+  delete the empty ones and the comments.
 - **The kit changes.** A kit update replaces the kit's own skills and queries. It never touches
   your copies, so a change to the kit never breaks them.
 - **Use the tools, never your own scripts.** Do every job with the standard tools: `coquette`,

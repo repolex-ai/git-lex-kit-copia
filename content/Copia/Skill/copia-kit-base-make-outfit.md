@@ -40,6 +40,7 @@ git lex create outfit <outfit-id>
 | `copia.Outfit.id` | `<copia/Outfit/<outfit-id>>` |
 | `copia.Outfit.outfitId` | `"<outfit-id>"` |
 | `copia.Outfit.outfitName` | the name written in prompts, in capitals |
+| `copia.Outfit.title` | a short name; `coquette list` shows it |
 | `copia.Outfit.outfitDescription` | the outfit as worn, outermost layer first |
 | `copia.Outfit.relatedToId` | each Item, one per line: `<copia/Item/<item-id>>` |
 | `copia.Outfit.cue` | optional: when the outfit is worn |
