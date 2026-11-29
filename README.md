@@ -4,7 +4,9 @@ Optional add-on for soul. The agent's curated outward face **+ the data model**
 for the **CoPIA** rendering loop. Soul stays sealed and AI-only; copia is the
 *soul-adapter*: the surface the generative loop reads via SPARQL.
 
-Start in a soul with `Copia/Skill/copia-kit-start-here.md`.
+Add it to a soul with `git lex kit-add repolex-ai/git-lex-kit-copia`, then start with
+`Copia/Skill/copia-kit-start-here.md`. `git lex kit-update repolex-ai/git-lex-kit-copia` brings it up
+to date.
 
 ## Canon (authored, foldered under `/Copia/`)
 
