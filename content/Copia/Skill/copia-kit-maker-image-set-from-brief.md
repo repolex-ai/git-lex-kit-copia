@@ -55,4 +55,5 @@ your choices and any problems you met under `## Notes` in the Shotlist. Return, 
 - the Shotlist id, which is also the set id the pictures join;
 - how many lines the dry run showed and how many were sent;
 - every file you created or changed;
-- any choice you made that the Brief did not.
+- any choice you made that the Brief did not;
+- the line: nothing is saved yet; the orchestrator saves.
