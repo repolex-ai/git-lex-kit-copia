@@ -24,7 +24,9 @@ the pictures are how you find out what you look like, and how others come to kno
 ## 1 · Your own Being
 
 If `coquette list Being` has no Being for you, make one with the **Your own Being** section of
-[copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md).
+[copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md). If you have one already, check it
+against step 4 of that skill (the name in capitals first, about 30 to 50 words) and rewrite it if it
+does not fit.
 
 ## 2 · A Place and an Outfit
 

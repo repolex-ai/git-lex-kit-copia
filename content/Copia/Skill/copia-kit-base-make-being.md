@@ -50,6 +50,7 @@ identify the figure: build, skin, face, eyes, hair, markings.
 - Keep it to about 30 to 50 words.
 - No clothing. Clothing belongs to an Outfit.
 - No style, light, composition or camera. Those belong to the prompt.
+- No expression or mood (a calm face, a quiet smile). Each shot gives the face its own.
 - Say what is there. Do not describe the figure by what it is not.
 - A Being need not be a person. For an animal or a creature, describe its fur, scales or feathers
   where a person's description has skin and hair: `MOSS is a small grey owl, with ...`.
