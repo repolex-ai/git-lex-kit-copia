@@ -99,7 +99,8 @@ Then the same command without `-n`. The same command fires a video list.
 - `--aspect` is `portrait` (1664x2048), `square` (1856x1856) or `landscape` (2048x1664), and the
   `CROP:` in every line matches it. Leave `--aspect` off when any line starts from a picture.
 - `--batch N` makes N images per shot. `--variation` (0.0 to 1.0) sets how far they differ.
-- The whole list renders with one seed, so the variety in a set comes from the lines.
+- The whole list renders with one seed. That keeps a Being's face the same across the set; the
+  variety comes from the lines.
 
 ## 7 · Save
 

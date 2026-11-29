@@ -28,8 +28,11 @@ syrinx query '<copia/Query/copia-kit-images-in-set>' set=pan/ImageSet/<set-id>
 ## 2 · Open one
 
 Every image is reached through Pan by its id, never through a folder on disk. Pan serves the
-picture at `/pan/media/<id>`, and a small one at `/pan/media/<id>/thumbnail`, on Pan's address.
-Open it at full size, one image at a time.
+picture at `/pan/media/<id>`, and a small one at `/pan/media/<id>/thumbnail`, on pand's address
+(`http://127.0.0.1:7401` by default).
+
+Look at the whole set small first, through the thumbnails. Then open at full size, one at a time,
+the images you want to judge.
 
 Its caption and the prompt that made it:
 
@@ -54,7 +57,7 @@ Score each axis from 1 to 5: 5 emphatic yes, 4 yes, 3 neutral, 2 no, 1 emphatic 
 
 ## 4 · Record
 
-Every image you open gets a note:
+Every image you score gets a note. Looking over the thumbnails needs none.
 
 ```bash
 git lex create familiarlooknote <yyyymmdd>-<image id>

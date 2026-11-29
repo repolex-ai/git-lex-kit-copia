@@ -12,7 +12,7 @@
 <https://repolex.ai/ontology/copia> a owl:Ontology ;
     rdfs:label "Copia Kit Ontology" ;
     rdfs:comment "The agent's curated outward face + the CoPIA render data model. Soul-adapter. Optional add-on for soul." ;
-    owl:versionInfo "0.48.2" ;
+    owl:versionInfo "0.48.3" ;
     owl:imports <https://repolex.ai/ontology/soul/> .
 
 copia:AffordanceValue a rdfs:Datatype ;
@@ -756,7 +756,7 @@ copia:FamiliarLookNote a owl:Class ;
     rdfs:subClassOf git-lex:Thing ;
     git-lex:foldered true ;
     rdfs:label "FamiliarLookNote" ;
-    rdfs:comment "The familiar's living note on one image she has deliberately viewed. Created at first look, updated at every later look. Frontmatter carries the current verdicts; the body holds the dated felt notes; git holds the history." ;
+    rdfs:comment "A living note on one image its author has deliberately viewed. Created at first look, updated at every later look. Frontmatter carries the current verdicts; the body holds the dated felt notes; git holds the history." ;
     rdfs:subClassOf [ a owl:Restriction ; owl:onProperty copia:lookTechnicallySound ; owl:maxCardinality 1 ] ;
     rdfs:subClassOf [ a owl:Restriction ; owl:onProperty copia:lookFeelsLikeBeing ;   owl:maxCardinality 1 ] ;
     rdfs:subClassOf [ a owl:Restriction ; owl:onProperty copia:lookStandout ;         owl:maxCardinality 1 ] ;
