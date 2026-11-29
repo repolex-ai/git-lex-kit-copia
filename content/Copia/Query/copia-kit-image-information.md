@@ -27,14 +27,14 @@ words come out) are answered here.
 - The scores (`?technicalScore`, `?aestheticScore`, `?anatomyScore`, 0 to 100) are provisional:
   read their critiques, and do not rank by them.
 - The long caption describes the whole frame, including any text written in the picture.
+- The short columns come first and the long ones (captions, critiques, prompt) last.
 
 ```sparql
 PREFIX pan: <https://repolex.ai/ontology/pan/>
-SELECT ?ready ?shortCaption ?longCaption (GROUP_CONCAT(DISTINCT ?object; separator=", ") AS ?objects)
-       ?camera ?framing ?subjectFacing ?posture ?gaze ?expression ?action ?energy ?mood ?lighting
-       ?style ?medium ?location ?width ?height ?rating ?picked ?rejected
-       ?technicalScore ?technicalCritique ?aestheticScore ?aestheticCritique ?anatomyScore ?anatomyCritique
-       ?prompt
+SELECT ?ready ?framing ?subjectFacing ?gaze ?expression ?posture ?action ?camera ?energy ?mood
+       ?lighting ?style ?medium ?location ?rating ?picked ?rejected ?width ?height
+       ?technicalScore ?aestheticScore ?anatomyScore (GROUP_CONCAT(DISTINCT ?object; separator=", ") AS ?objects)
+       ?shortCaption ?anatomyCritique ?technicalCritique ?aestheticCritique ?longCaption ?prompt
 WHERE {
   OPTIONAL { ?image pan:enrichmentCompleteDate ?ready }
   OPTIONAL { ?image pan:shortCaption ?shortCaption }

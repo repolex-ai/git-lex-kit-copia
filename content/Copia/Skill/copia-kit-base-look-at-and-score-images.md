@@ -81,7 +81,8 @@ Score each axis from 1 to 5: 5 emphatic yes, 4 yes, 3 neutral, 2 no, 1 emphatic 
 
 ## 4 · Record
 
-Every image you open gets a note.
+Every image you open gets a note. A judgement made from the data alone, with no image opened, goes
+under `## Notes` in the set's Shotlist instead.
 
 ```bash
 git lex create familiarlooknote <yyyymmdd>-<image id>

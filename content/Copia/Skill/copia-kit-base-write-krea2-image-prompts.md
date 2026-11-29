@@ -98,6 +98,8 @@ Lens, position and framing, in four short fragments or fewer, plus one facing fo
 - Default to close-up.
 - Say which way each figure is facing. To show one side of a face or body, name it: *three-quarter
   view, the left cheek toward the viewer*.
+- Facing the viewer draws the eyes to the viewer too. When the figure looks elsewhere, write its
+  facing as a direction (*facing left*) and say where it looks in `CONTEXT`.
 - In a sequence, a change of facing needs the turn in between written as its own shots.
 
 ## LIGHT
