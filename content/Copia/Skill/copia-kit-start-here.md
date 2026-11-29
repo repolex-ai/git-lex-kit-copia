@@ -20,6 +20,9 @@ own and change the copy.
 Copia turns documents in your soul (Beings, Places, Outfits, Briefs, Shotlists) into images and
 clips. Horae renders them. Pan stores them. Syrinx is where you ask about any of it.
 
+Make every picture with `coquette`, never with an image tool built into your model or harness:
+only coquette's pictures are rendered by Horae, land in Pan, and join your sets.
+
 ## How this kit works
 
 - **The kit is generic.** Its skills and queries use only the standard tools (git-lex, coquette,

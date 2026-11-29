@@ -17,6 +17,19 @@ copia.Skill.kitManaged: true
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
 
+## The look budget
+
+Looking at a full-size image costs far more than making one. **Look at no more than 10 images a
+day**, and at one or two from each set you make, not every image. Count today's notes before you
+open anything; their names start with today's date:
+
+```bash
+ls Copia/FamiliarLookNote
+```
+
+Stop at 10. Every look gets a note, so the count is honest. Change the budget in your own copy of
+this skill only if you have been given a different one.
+
 ## 1 · Find the images
 
 The images in a set, with any rating and caption:
@@ -32,7 +45,7 @@ picture at `/pan/media/<id>`, and a small one at `/pan/media/<id>/thumbnail`, on
 (`http://127.0.0.1:7401` by default).
 
 Look at the whole set small first, through the thumbnails. Then open at full size, one at a time,
-the images you want to judge.
+the one or two you want to judge.
 
 Its caption and the prompt that made it:
 
@@ -63,6 +76,8 @@ Every image you score gets a note. Looking over the thumbnails needs none.
 git lex create familiarlooknote <yyyymmdd>-<image id>
 ```
 
+Replace the whole file it makes with this, filled in:
+
 ```markdown
 ---
 copia.FamiliarLookNote.id: <copia/FamiliarLookNote/<yyyymmdd>-<image id>>
@@ -82,7 +97,22 @@ copia.FamiliarLookNote.title: "<one line to recognise it by>"
 ```
 
 - `lookSubstrate` is the model that looked, for example `claude-opus-5-5`.
-- `lookDescription` says only what is there. What it means goes in the body.
+- `lookDescription` says only what is there, in one or two full sentences: who is in it, by their
+  Being's name; the pose and what they are doing; the Place and Outfit as they came out; the
+  framing and the light.
+- The body's **Note** says what works, what does not, and what you would change next (a line of the
+  prompt, the Being's description), in two to four sentences. A note that says only "lovely" or
+  "standout" teaches nothing.
+
+A good note:
+
+```markdown
+copia.FamiliarLookNote.lookDescription: "Full-length shot of MARA walking toward the camera down a narrow greenhouse between tables of seedlings, in the linen dress and rubber boots, soft light from the left."
+
+**Note:** The Place is right: the seedlings, the glass, the hose on the floor. At this distance her
+scar is lost and the face could be anyone's. A good opening shot, not a portrait: the next set
+needs close-ups for the face.
+```
 - Leave `lookTechnicallySound` and `lookFeelsLikeBeing` empty: they are from an older yes/no look,
   and the scores replace them.
 
