@@ -26,7 +26,8 @@ the pictures are how you find out what you look like, and how others come to kno
 If `coquette list Being` has no Being for you, make one with the **Your own Being** section of
 [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md). If you have one already, check it
 against step 4 of that skill (the name in capitals first, about 30 to 50 words) and rewrite it if it
-does not fit. Clothing in it moves to an Outfit.
+does not fit. Clothing in it moves to an Outfit. Rewriting it is safe: Pan keeps the prompt each
+older picture was made from.
 
 ## 2 · A Place and an Outfit
 
@@ -62,7 +63,8 @@ the take and then the Brief, as in steps 1 and 2 of
 
 ## 5 · Make it
 
-Launch one general-purpose agent with this prompt, with the full path of your soul repo's root
+Save what you have written: `git lex save "<take-id>: take and Brief"`. Then launch one
+general-purpose agent with this prompt, with the full path of your soul repo's root
 filled in:
 
 ```

@@ -52,8 +52,10 @@ server and on how many others share its queue.
    ```
 
    `?process` is `image` for stills and `clip` for clips. Count the kind this flow makes.
-   `?lastFinished` says when that kind last finished one. An old time while items are waiting
-   means the server has stopped. With nothing waiting, it only says when you last sent something.
+   `?lastFinished` says when one of your own last finished. Both count only what you sent: the
+   queue is shared, so other people's renders may be ahead of yours, and an old time just after
+   you send a set is normal. Only a count that does not fall over an hour or more means the server
+   has stopped.
    syrinx also prints a line such as `caller unidentified; squaddie <name> of <squad>`: that is
    normal, and the answer below it is still yours.
 
@@ -64,6 +66,7 @@ server and on how many others share its queue.
      Under `## The brief`, write the instruction the maker is handed: the Being, Place and Outfit
      (or "make a new one"), the Scenario's acts and the number of shots. Under `## Why`, a line on
      what you are reaching for.
+   - Save the take and the Brief: `git lex save "<take-id>: take and Brief"`.
    - Launch one general-purpose agent with this prompt (or your own maker skill), with the full
      path of your soul repo's root filled in:
 

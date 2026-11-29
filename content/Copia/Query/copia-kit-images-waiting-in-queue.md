@@ -16,8 +16,9 @@ copia.Query.kitManaged: true
 
 Run it as `syrinx query '<copia/Query/copia-kit-images-waiting-in-queue>'`. One row per kind of render:
 `image` for stills, `clip` for clips. `?waiting` is how many are queued or running; `?lastFinished`
-is when that kind last finished one, so a count that is not falling with an old time means the
-server has stopped. It counts only renders you sent (`origin "direct"`); items Horae makes for
+is when one of yours last finished. The queue is shared, so other people's renders may be ahead of
+yours: an old time just after you send a set is normal, and only a count that does not fall over an
+hour or more means the server has stopped. It counts only renders you sent (`origin "direct"`); items Horae makes for
 itself while it talks are not renders.
 
 ```sparql
