@@ -51,7 +51,7 @@ Launch one general-purpose agent with this prompt, with the full path of your so
 filled in:
 
 ```
-Run the skill copia-kit-maker-image-set-from-brief, in Copia/Skill/copia-kit-maker-image-set-from-brief.md, with Brief <copia/Brief/<brief-id>>. Work from the soul repo at <the full path of your soul repo's root>.
+Run the skill copia-kit-maker-image-set-from-brief, in Copia/Skill/copia-kit-maker-image-set-from-brief.md, with Brief <copia/Brief/<brief-id>>. Work from the soul repo at <the full path of your soul repo's root>. Run each command on its own, with no pipes, chains or cd.
 ```
 
 When it returns, check the Shotlist as the loop does, then run `git lex save "<what was fired>"`.

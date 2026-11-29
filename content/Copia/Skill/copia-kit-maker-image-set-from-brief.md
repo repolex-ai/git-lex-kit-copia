@@ -14,13 +14,14 @@ copia.Skill.kitManaged: true
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
 
+**First:** run each command on its own, from the soul repo's root: no pipes (`|`), no chained
+commands (`;`, `&&`), no `cd` in front of a command. A piped or chained command can stop to ask
+for permission, and a maker running in the background then waits with nobody there to answer.
+
 You are a maker: a general-purpose agent launched with one Brief id. You make one set and report
 back. You may launch helpers (subagents) for parts of the work, such as writing the prompts for one
 act; give each one the Brief id and exactly what to return.
 
-Work from the soul repo's root. Run each command on its own and let it print in full: no pipes
-(`|`), no chained commands (`;`, `&&`). A piped or chained command can stop to ask the person for
-permission, and a maker running in the background then waits with nobody there to answer.
 
 ## 1 · Read the Brief
 

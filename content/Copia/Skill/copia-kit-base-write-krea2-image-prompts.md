@@ -80,9 +80,9 @@ The action, what each figure is touching, and each face's expression.
 - Name an expression for each face in frame: *WOMAN1 is smiling.*
 - Use only what the Being, Outfit and Place really have: no sleeves to push up on a sleeveless
   shirt.
-- Name two or three objects at most, only those a figure is touching or beside. Every object
-  named takes space in the frame. From a Place's description, keep only the two or three things
-  this shot needs; a Place's renderRule that asks for more wins over this default.
+- Name few objects, two or three where you can, and only those a figure is touching or beside.
+  Every object named takes space in the frame. From a Place's description, keep only what this
+  shot needs. When the Brief needs more, name each one briefly.
 - An action may only touch something the prompt has already named.
 
 ## COMPOSITION

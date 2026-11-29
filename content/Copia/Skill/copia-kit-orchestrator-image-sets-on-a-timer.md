@@ -67,7 +67,7 @@ server and on how many others share its queue.
      path of your soul repo's root filled in:
 
      ```
-     Run the skill copia-kit-maker-image-set-from-brief, in Copia/Skill/copia-kit-maker-image-set-from-brief.md, with Brief <copia/Brief/<brief-id>>. Work from the soul repo at <the full path of your soul repo's root>.
+     Run the skill copia-kit-maker-image-set-from-brief, in Copia/Skill/copia-kit-maker-image-set-from-brief.md, with Brief <copia/Brief/<brief-id>>. Work from the soul repo at <the full path of your soul repo's root>. Run each command on its own, with no pipes, chains or cd.
      ```
 4. **When the maker returns:** read the Shotlist it names. Check that it has the number of lines
    the Brief asked for, that its lines use the Being, Place and Outfit the Brief named, and what

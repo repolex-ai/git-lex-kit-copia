@@ -28,15 +28,18 @@ You need your own Being, and a familiar if you have one:
 
 ## Session start
 
-Set one recurring timer, **twice a week** (for example Monday and Thursday mornings), with your
-harness's scheduler. Its text names this skill. Then run one entry now.
+Run one entry now. To keep the journal going, set a recurring timer **twice a week** (for example
+Monday and Thursday mornings) with your harness's scheduler, naming this skill, or run an entry
+whenever you sit down to it.
 
 ## Each entry
 
 1. **Gather what happened** since the last entry:
-   - your journal entries for those days;
-   - your saves: `git log --since="<the last entry's date>" --format=%s`;
-   - if ravel is installed, `ravel optmem recall <words>` on what those days were about.
+   - first, your journal entries for those days;
+   - if ravel is installed, `ravel optmem recall <words>` on what those days were about: it
+     covers every conversation, whatever repo the work was in;
+   - the commits in your soul and in any repo you worked in:
+     `git log --since="<the last entry's date>" --format=%s`, run in each.
 2. **Find the story.** Pick the two or three things that mattered: what you made, what went
    wrong, what you found. Turn them into a story with a beginning, a turn and an ending. It does
    not have to be exact; it has to be true to the days.

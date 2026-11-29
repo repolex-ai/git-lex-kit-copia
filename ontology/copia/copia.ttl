@@ -12,7 +12,7 @@
 <https://repolex.ai/ontology/copia> a owl:Ontology ;
     rdfs:label "Copia Kit Ontology" ;
     rdfs:comment "The agent's curated outward face + the CoPIA render data model. Soul-adapter. Optional add-on for soul." ;
-    owl:versionInfo "0.48.3" ;
+    owl:versionInfo "0.48.4" ;
     owl:imports <https://repolex.ai/ontology/soul/> .
 
 copia:AffordanceValue a rdfs:Datatype ;
@@ -43,7 +43,7 @@ copia:Place a owl:Class ;
     rdfs:subClassOf git-lex:Thing ;
     git-lex:foldered true ;
     rdfs:label "Place" ;
-    rdfs:comment "A location in an inner-world. Carries scene-field defaults the resolver expands into prompt text." ;
+    rdfs:comment "A location that can be named in a prompt. Its description is written into the prompt as it is." ;
     rdfs:subClassOf [
         a owl:Restriction ;
         owl:onProperty copia:placeId ;
@@ -58,13 +58,13 @@ copia:placeId a owl:DatatypeProperty ;
 
 copia:placeName a owl:DatatypeProperty ;
     rdfs:label "place name" ;
-    rdfs:comment "Short human-facing handle." ;
+    rdfs:comment "The name written in prompts, in capitals." ;
     rdfs:domain copia:Place ;
     rdfs:range xsd:string .
 
 copia:placeDescription a owl:DatatypeProperty ;
     rdfs:label "place description" ;
-    rdfs:comment "Canonical prose grounding — the human-readable anchor; scene* fields carry the structured defaults." ;
+    rdfs:comment "What the Place looks like, written to go into a prompt: where it is, what is in it, and the light." ;
     rdfs:domain copia:Place ;
     rdfs:range xsd:string .
 
@@ -164,13 +164,13 @@ copia:beingId a owl:DatatypeProperty ;
 
 copia:beingName a owl:DatatypeProperty ;
     rdfs:label "being name" ;
-    rdfs:comment "Short handle." ;
+    rdfs:comment "The name written in prompts, in capitals." ;
     rdfs:domain copia:Being ;
     rdfs:range xsd:string .
 
 copia:beingDescription a owl:DatatypeProperty ;
     rdfs:label "being description" ;
-    rdfs:comment "Canonical prose identity. The scene* fields carry the structured defaults (characters/posture/expression/gaze)." ;
+    rdfs:comment "What the figure looks like, written to go into a prompt: build, skin, face, eyes, hair, markings." ;
     rdfs:domain copia:Being ;
     rdfs:range xsd:string .
 
@@ -1031,7 +1031,7 @@ copia:Shotlist a owl:Class ;
     git-lex:authoringGuidance """
 Required, in the frontmatter, not the body: name the Brief this list was fired
 from in the `relatedToId` key, angle-bracket form: <copia/Brief/identifier>. A
-shot list will not save without it. There is no relatedToBriefId any more.
+shot list will not save without it.
 
 ## The lines
 One shot per line, in the order fired, and nothing else: no numbering, no bullets, no code fence. The shot number is the line's position. Each line is one of two forms:
