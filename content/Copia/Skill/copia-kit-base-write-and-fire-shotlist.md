@@ -57,6 +57,10 @@ What this take is reaching for.
 What you expect to land, and what you think is risky.
 ```
 
+Write both before firing. A take written afterwards, to trace a set that already fired, says so in
+its first line and writes "none written before firing" under `## Prediction`, never a guess made
+after the fact.
+
 ## 2 · Write the Brief
 
 ```bash
