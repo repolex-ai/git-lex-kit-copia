@@ -16,6 +16,10 @@ own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-her
 
 An Outfit is a named set of garments worn together. Each garment is its own Item.
 
+Every ScenarioTake names at least one Outfit. A figure that wears nothing, such as an animal, still
+gets one: an Outfit called `bare`, with outfitName `BARE`, an outfitDescription such as "nothing
+worn", and no Items. Make it once and name it in every take where nothing is worn.
+
 ## 1 · Check what exists
 
 ```bash
