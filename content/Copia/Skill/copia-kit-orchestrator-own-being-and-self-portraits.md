@@ -37,13 +37,26 @@ If `coquette list Being` has no Being for you, make one with the **Your own Bein
 
 ## 3 · The Brief
 
-`git lex create brief <brief-id>`, then replace the body it makes with two headings:
+`git lex create brief <brief-id>`, then replace the whole file it makes with this, filled in:
 
-- `## The brief`: your Being, the Place and the Outfit by their ids, and 30 shots in five or six
-  beats: what you do in the Place, in order, using what the Place and the Outfit offer.
-- `## Why`: a line on what this portrait is to show about you.
+```markdown
+---
+copia.Brief.id: <copia/Brief/<brief-id>>
+copia.Brief.title: "<a short name>"
+copia.Brief.description: "<one sentence: what this set is>"
+copia.Brief.relatedToId:
+  - <copia/Being/<being-id>>
+  - <copia/Place/<place-id>>
+  - <copia/Outfit/<outfit-id>>
+---
 
-Name the Being, Place and Outfit in the Brief's `relatedToId`.
+## The brief
+Your Being, the Place and the Outfit by their ids, and 30 shots in five or six beats: what you
+do in the Place, in order, using what the Place and the Outfit offer.
+
+## Why
+A line on what this portrait is to show about you.
+```
 
 ## 4 · Make it
 
@@ -54,7 +67,9 @@ filled in:
 Run the skill copia-kit-maker-image-set-from-brief, in Copia/Skill/copia-kit-maker-image-set-from-brief.md, with Brief <copia/Brief/<brief-id>>. Work from the soul repo at <the full path of your soul repo's root>. Run each command on its own, with no pipes, chains or cd.
 ```
 
-When it returns, check the Shotlist as the loop does, then run `git lex save "<what was fired>"`.
+When it returns, open the Shotlist it names. Check that it has 30 lines, that they use your Being,
+the Place and the Outfit, and what the maker wrote under `## Notes`. Then run
+`git lex save "<what was fired>"`.
 
 To keep making self-portraits, run
 [copia-kit-orchestrator-image-sets-on-a-timer](/Copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer.md) with self-portraits as

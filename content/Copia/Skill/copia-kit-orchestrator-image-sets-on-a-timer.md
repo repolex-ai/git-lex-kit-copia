@@ -58,11 +58,11 @@ server and on how many others share its queue.
 
 2. **At or above the floor, or a maker still running:** do nothing this tick.
 3. **Below the floor:** write a Brief and launch one maker.
-   - `git lex create brief <brief-id>`. Replace the body it makes with two headings. Under
-     `## The brief`, write the instruction the maker is handed: the Being, Place and Outfit (or
-     "make a new one"), the Scenario if there is one, and the number of shots. Under `## Why`, a
-     line on what you are reaching for. Name the Being, Place and Outfit in the Brief's
-     `relatedToId`.
+   - `git lex create brief <brief-id>`. Replace the whole file it makes with the Brief template in
+     [copia-kit-orchestrator-own-being-and-self-portraits](/Copia/Skill/copia-kit-orchestrator-own-being-and-self-portraits.md),
+     step 3. Under `## The brief`, write the instruction the maker is handed: the Being, Place and
+     Outfit (or "make a new one"), the Scenario if there is one, and the number of shots. Under
+     `## Why`, a line on what you are reaching for.
    - Launch one general-purpose agent with this prompt (or your own maker skill), with the full
      path of your soul repo's root filled in:
 

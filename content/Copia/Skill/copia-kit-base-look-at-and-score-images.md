@@ -17,6 +17,9 @@ copia.Skill.kitManaged: true
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
 
+If you have a rule to ask before looking at images, follow it first: ask, and look only after a
+yes.
+
 ## The look budget
 
 Looking at a full-size image costs far more than making one. **Look at no more than 10 images a
