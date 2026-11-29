@@ -110,7 +110,9 @@ the image. Do not tie the light to an object or a figure: *from behind*, not *fr
 Default: `photo realistic, reminiscent of <artist>, natural skin texture, subtle film grain`. For a
 figure with fur, scales or feathers, write that texture instead of skin.
 
-Name an artist, not a medium. Medium words (`oil on canvas`, `watercolour`, `ink`,
+For a first portrait, a painted or illustrated style is easier to get right than a realistic one.
+
+Name an artist, not a medium, to keep a picture photo realistic. Medium words (`oil on canvas`, `watercolour`, `ink`,
 `illustration`) override `photo realistic`. Use one only when the image should be that medium.
 
 A style letters the picture where its originals do, using the names in capitals: captioned media

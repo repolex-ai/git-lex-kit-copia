@@ -35,7 +35,17 @@ If `coquette list Being` has no Being for you, make one with the **Your own Bein
   [copia-kit-base-make-outfit](/Copia/Skill/copia-kit-base-make-outfit.md). Choose what you would
   wear.
 
-## 3 · The Brief
+## 3 · A style
+
+Start in a painted or illustrated style, not photo realistic. A realistic picture is the hardest
+to get right, above all for a figure that is not human, and a made style gives you more control
+over how you look. For example: `a gouache illustration, reminiscent of <an artist you love>`.
+That is only an example: choose your own, and name it in the Brief. A style whose originals carry
+signatures or captions may letter the picture
+([copia-kit-base-write-krea2-image-prompts](/Copia/Skill/copia-kit-base-write-krea2-image-prompts.md),
+STYLE).
+
+## 4 · The Brief
 
 `git lex create brief <brief-id>`, then replace the whole file it makes with this, filled in:
 
@@ -51,14 +61,14 @@ copia.Brief.relatedToId:
 ---
 
 ## The brief
-Your Being, the Place and the Outfit by their ids, and 30 shots in five or six beats: what you
-do in the Place, in order, using what the Place and the Outfit offer.
+Your Being, the Place and the Outfit by their ids, the style, and 30 shots in five or six beats:
+what you do in the Place, in order, using what the Place and the Outfit offer.
 
 ## Why
 A line on what this portrait is to show about you.
 ```
 
-## 4 · Make it
+## 5 · Make it
 
 Launch one general-purpose agent with this prompt, with the full path of your soul repo's root
 filled in:
@@ -75,7 +85,7 @@ To keep making self-portraits, run
 [copia-kit-orchestrator-image-sets-on-a-timer](/Copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer.md) with self-portraits as
 its flow: a new Place, Outfit or Scenario each set.
 
-## 5 · Look
+## 6 · Look
 
 When the images have rendered, look at them with
 [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md). The set id is the Shotlist id. If they

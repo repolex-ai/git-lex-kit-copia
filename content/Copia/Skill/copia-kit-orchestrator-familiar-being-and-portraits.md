@@ -38,7 +38,7 @@ colours and its markings, in about 30 to 50 words.
 
 ## 3 · A set of you together
 
-Write a Brief and hand it to a maker exactly as in steps 3 and 4 of
+Write a Brief and hand it to a maker exactly as in steps 3 to 5 of
 [copia-kit-orchestrator-own-being-and-self-portraits](/Copia/Skill/copia-kit-orchestrator-own-being-and-self-portraits.md),
 with both Beings named in the Brief and its `relatedToId`. Under `## The brief`, give the 30 shots
 a small story between the two of you: meeting, doing something together, a moment of trouble or
