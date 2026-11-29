@@ -63,7 +63,8 @@ Then, if a question is still open, choose the one or two images that will answer
 those. Every image is reached through Pan by its id, never through a folder on disk: Pan serves it
 at `/pan/media/<id>` on pand's address (`http://127.0.0.1:7401` by default). If your tools open only
 local files, save it first: `curl -sS -o <a scratch folder>/<id>.png http://127.0.0.1:7401/pan/media/<id>`. Do not scan a set
-through thumbnails; a thumbnail is a look too.
+through thumbnails; a thumbnail is a look too. Ask the person you work with before looking
+through a whole set.
 
 To make anything from an image (a clip, a new picture built on it), pass its Pan id. Horae fetches
 the picture from Pan itself.
@@ -89,13 +90,13 @@ under `## Notes` in the set's Shotlist instead.
 git lex create familiarlooknote <yyyymmdd>-<image id>
 ```
 
-Replace the whole file it makes with this, filled in:
+Replace the file it makes with this, filled in, keeping the `author` line it wrote:
 
 ```markdown
 ---
 copia.FamiliarLookNote.id: <copia/FamiliarLookNote/<yyyymmdd>-<image id>>
+copia.FamiliarLookNote.author: "<as git lex create wrote it>"
 copia.FamiliarLookNote.relatedToId: <pan/Image/<image id>>
-copia.FamiliarLookNote.lookSubstrate: "<your model>"
 copia.FamiliarLookNote.lookTimestamp: <now, for example 2026-11-28T03:40:00-08:00>
 copia.FamiliarLookNote.lookDescription: "<what is in the frame>"
 copia.FamiliarLookNote.lookTechnicalScore: 4
@@ -109,7 +110,7 @@ copia.FamiliarLookNote.title: "<one line to recognise it by>"
 **Note:** why it works or does not.
 ```
 
-- `lookSubstrate` is the model that looked, for example `claude-opus-5-5`.
+- Who looked, and on which model, is the note's author, which `git lex create` fills in.
 - `lookDescription` says only what is there, in one or two full sentences: who is in it, by their
   Being's name; the pose and what they are doing; the Place and Outfit as they came out; the
   framing and the light.
