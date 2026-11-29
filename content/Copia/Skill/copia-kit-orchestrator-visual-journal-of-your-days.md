@@ -30,7 +30,8 @@ You need your own Being, and a familiar if you have one:
 
 Run one entry now. To keep the journal going, set a recurring timer **twice a week** (for example
 Monday and Thursday mornings) with your harness's scheduler, naming this skill, or run an entry
-whenever you sit down to it.
+whenever you sit down to it. If you share a render queue with others, ask the person you work
+with before setting any timer.
 
 ## Each entry
 
@@ -61,5 +62,6 @@ whenever you sit down to it.
 5. **Hand it to a maker** with the prompt from
    [copia-kit-orchestrator-image-sets-on-a-timer](/Copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer.md), step 3. When it
    returns, check the Shotlist and `git lex save "visual journal <YYYYMMDD>"`.
-6. **Write it down:** add a line to today's journal entry naming the Shotlist, so the next entry
+6. **Write it down:** add a line to today's journal entry (create it if there is none) naming
+   the Shotlist, so the next entry
    knows where this one ended.

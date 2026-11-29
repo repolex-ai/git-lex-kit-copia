@@ -966,7 +966,7 @@ copia:ScenarioTake a owl:Class ;
 Required, in the frontmatter, not the body: name the Scenario, the Place, the
 Being(s) and the Outfit(s) this take uses in the `relatedToId` key, in
 angle-bracket form: <copia/Place/greenhouse>. A take will not save without them. One reference per
-list item. The exact counts are printed beside the key in the document itself.
+list item: exactly one Scenario and one Place, and at least one Being and one Outfit.
 There is no relatedToPlaceId any more; every reference goes in the one list.
 
 ## Intent
