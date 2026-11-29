@@ -109,6 +109,7 @@ the kind of thing it works on, not one example of it (`places`, not one place), 
 | `coquette image "<prompt>"` | one image |
 | `coquette video "<prompt>" --source-img-id <pan id>` | one 12-second clip from a picture |
 | `coquette list [Being\|Outfit\|Place\|Item\|Action]` | what exists in your soul |
+| `cosee go <image id>` | puts an image on CoPIA's shared window, for the person you work with; `cosee` alone shows what is there |
 | `syrinx query` | lists the saved queries; `syrinx query '<copia/Query/copia-kit-images-waiting-in-queue>'` runs one |
 | `syrinx sparql '<query>'` | asks Pan, Horae and your soul; `syrinx guide` teaches the queries |
 

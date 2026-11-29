@@ -60,6 +60,8 @@ Two of a kind are numbered: `WOMAN1` and `WOMAN2`; a woman and an owl are `WOMAN
   `WOMAN: MARA. MARA is a woman, slender, …`
 - To use an Outfit, write its name in capitals, then its description:
   `WOMAN: MARA. MARA is a woman, …, wearing THE LINEN DRESS, a loose white linen dress …`
+- An Item has no name in capitals: write its description in plain words where it is worn or
+  held, `holding a small dog-eared notebook`.
 - To use a Place, write its name in capitals in `SUBJECT`, and put the parts of its description
   that are in frame in `CONTEXT`.
 - A name in capitals can be written into the picture as text wherever the scene has labels, signs
@@ -93,7 +95,7 @@ Lens, position and framing, in four short fragments or fewer: *85mm lens, from a
 
 - Default to close-up.
 - Say which way each figure is facing. To show one side of a face or body, name it: *three-quarter
-  view, the left cheek toward the camera*.
+  view, the left cheek toward the viewer*.
 - In a sequence, a change of facing needs the turn in between written as its own shots.
 
 ## LIGHT
