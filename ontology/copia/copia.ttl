@@ -12,7 +12,7 @@
 <https://repolex.ai/ontology/copia> a owl:Ontology ;
     rdfs:label "Copia Kit Ontology" ;
     rdfs:comment "The agent's curated outward face + the CoPIA render data model. Soul-adapter. Optional add-on for soul." ;
-    owl:versionInfo "0.48.7" ;
+    owl:versionInfo "0.49.0" ;
     owl:imports <https://repolex.ai/ontology/soul/> .
 
 copia:AffordanceValue a rdfs:Datatype ;
@@ -761,7 +761,6 @@ copia:FamiliarLookNote a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ; owl:onProperty copia:lookFeelsLikeBeing ;   owl:maxCardinality 1 ] ;
     rdfs:subClassOf [ a owl:Restriction ; owl:onProperty copia:lookStandout ;         owl:maxCardinality 1 ] ;
     rdfs:subClassOf [ a owl:Restriction ; owl:onProperty copia:lookDescription ;      owl:maxCardinality 1 ] ;
-    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty copia:lookSubstrate ;        owl:maxCardinality 1 ] ;
     rdfs:subClassOf [ a owl:Restriction ; owl:onProperty copia:lookTimestamp ;        owl:maxCardinality 1 ] ;
     rdfs:subClassOf [ a owl:Restriction ; owl:onProperty copia:lookTechnicalScore ;   owl:maxCardinality 1 ] ;
     rdfs:subClassOf [ a owl:Restriction ; owl:onProperty copia:lookEmotiveScore ;     owl:maxCardinality 1 ] ;
@@ -791,12 +790,6 @@ copia:lookStandout a owl:DatatypeProperty ;
 copia:lookDescription a owl:DatatypeProperty ;
     rdfs:label "look description" ;
     rdfs:comment "The looker's own words for what is THERE — not what it meant, that belongs in the body." ;
-    rdfs:domain copia:FamiliarLookNote ;
-    rdfs:range xsd:string .
-
-copia:lookSubstrate a owl:DatatypeProperty ;
-    rdfs:label "look substrate" ;
-    rdfs:comment "Which model held the MOST RECENT look (e.g. claude-opus-4-8, claude-fable-5). Per-viewing substrate history lives in the body's dated lines and in git." ;
     rdfs:domain copia:FamiliarLookNote ;
     rdfs:range xsd:string .
 
