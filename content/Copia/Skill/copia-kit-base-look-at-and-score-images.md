@@ -61,8 +61,7 @@ not read the image yet; wait and run it again.
 
 Then, if a question is still open, choose the one or two images that will answer it and open only
 those. Every image is reached through Pan by its id, never through a folder on disk: Pan serves it
-at `/pan/media/<id>` on pand's address (`http://127.0.0.1:7401` by default). If your tools open only
-local files, save it first: `curl -sS -o <a scratch folder>/<id>.png http://127.0.0.1:7401/pan/media/<id>`. Do not scan a set
+at `/pan/media/<id>` on pand's address (`http://127.0.0.1:7401` by default). Do not scan a set
 through thumbnails; a thumbnail is a look too. Ask the person you work with before looking
 through a whole set.
 
