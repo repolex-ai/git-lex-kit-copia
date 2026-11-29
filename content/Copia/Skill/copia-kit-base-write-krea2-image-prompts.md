@@ -11,8 +11,7 @@ copia.Skill.kitManaged: true
 
 # copia-kit-base-write-krea2-image-prompts
 
-**A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
-own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
+**This skill is kit managed. Do not edit or change. Edits will be discarded.**
 
 ## The shape
 
@@ -50,28 +49,14 @@ Who and where, short and direct: *An image of a woman near a tall window.*
 
 ## The figure lines
 
-One line per figure, labeled with what the figure is: `WOMAN`, `MAN`, `PERSON`, `OWL`, `ROBOT`.
-Two of a kind are numbered: `WOMAN1` and `WOMAN2`; a woman and an owl are `WOMAN` and `OWL`.
+One line per figure, labeled to match the subject. One woman is `WOMAN`; two are `WOMAN1` and
+`WOMAN2`; two elephants are `ELEPHANT1` and `ELEPHANT2`.
 
 - Describe only what is visible: body, skin, hair, eyes, what is worn. Not what the figure is doing.
 - To use a Being, put its name in capitals first, then its description:
-  `WOMAN: MARA. MARA is a woman, slender, …`. Everywhere after the figure line, use the label:
-  `WOMAN is holding the cup`, not `MARA is holding the cup`.
-- To use an Outfit, write its name in capitals, then its description:
-  `WOMAN: MARA. MARA is a woman, …, wearing THE LINEN DRESS, a loose white linen dress …`
-- An Item has no name in capitals: write its description in plain words where it is worn or
-  held, `holding a small dog-eared notebook`.
-- To use a Place, write its name in capitals in `SUBJECT`, and put the parts of its description
-  that are in frame in `CONTEXT`.
-- coquette sends the prompt exactly as written: a name alone renders nothing, so the description
-  always follows it. CoPIA records the names it finds in the prompt with the image.
-- Write the name as a short phrase without dates or commas: a Place named "Old harbour, about
-  1900" is written `OLD HARBOUR`.
-- `coquette list` also shows names as `&id`, `$id` and `@id`. That notation is for chevrons on
-  CoPIA's shared surface, not for prompts.
-- A Being, Outfit or Place may carry `renderRule`s: `KREA2: NEVER <words> → <what to write
-  instead>`. They are for you, the writer. Follow one by writing its "instead" words. Never copy a
-  rule into the prompt, because "no X" in a prompt puts X in the image.
+  `WOMAN: MARA. MARA is a woman, slender, …`
+- To use an Outfit or Place, write its name in capitals. CoPIA records the names it finds in the
+  prompt with the image.
 
 ## CONTEXT
 
@@ -79,11 +64,8 @@ The action, what each figure is touching, and each face's expression.
 
 - Refer to figures by their labels, never by pronouns: `WOMAN2's cup`, not *her cup*.
 - Name an expression for each face in frame: *WOMAN1 is smiling.*
-- Use only what the Being, Outfit and Place really have: no sleeves to push up on a sleeveless
-  shirt.
-- Name few objects, two or three where you can, and only those a figure is touching or beside.
-  Every object named takes space in the frame. From a Place's description, keep only what this
-  shot needs. When the Brief needs more, name each one briefly.
+- Name two or three objects at most, only those a figure is touching or beside. Every object
+  named takes space in the frame.
 - An action may only touch something the prompt has already named.
 
 ## COMPOSITION
@@ -107,8 +89,7 @@ the image. Do not tie the light to an object or a figure: *from behind*, not *fr
 
 ## STYLE
 
-Default: `photo realistic, reminiscent of <artist>, natural skin texture, subtle film grain`. For a
-figure with fur, scales or feathers, write that texture instead of skin.
+Default: `photo realistic, reminiscent of <artist>, natural skin texture, subtle film grain`.
 
 Name an artist, not a medium. Medium words (`oil on canvas`, `watercolour`, `ink`,
 `illustration`) override `photo realistic`. Use one only when the image should be that medium.
@@ -145,8 +126,5 @@ Write the whole prompt as usual. The prompt still describes the full image.
 - Cut any phrase that does not describe the image.
 - Do not mention the camera unless a camera should appear in the image.
 - Name only body parts the crop can show. Extra parts make the model add more body.
-- Name each body part once per prompt. A hand named twice can render as two hands. When a Being
-  and an Outfit both describe the hair, keep one of them.
-- From a Being, Outfit or Place description, keep only what the crop shows: a close-up of the face
-  leaves out an ankle-length skirt.
+- Name each body part once per prompt. A hand named twice can render as two hands.
 - Each line in a Shotlist holds one whole prompt, with the sections in order on one line.
