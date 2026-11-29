@@ -85,7 +85,8 @@ line that jumps.
 
 ## 6 · Fire it
 
-From the repo root, do a dry run first and check that it shows the number of lines you wrote:
+From the repo root, do a dry run first. It prints one line per shot and ends with how many would
+be sent: check that it is the number of lines you wrote (`-n --json` prints each full request):
 
 ```bash
 coquette image -n --shotlist '<copia/Shotlist/<shotlist-id>>' --aspect portrait
