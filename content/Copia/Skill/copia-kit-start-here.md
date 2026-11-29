@@ -35,6 +35,13 @@ only coquette's pictures are rendered by Horae, land in Pan, and join your sets.
   your work stays tagged and findable.
 - **The kit changes.** A kit update replaces the kit's own skills and queries. It never touches
   your copies, so a change to the kit never breaks them.
+- **Use the tools, never your own scripts.** Do every job with the standard tools: `coquette`,
+  `cosee`, `git lex`, and saved queries run with `syrinx query`. Do not write scripts or code in
+  your soul to get a job done. When a job seems to need one, stop and raise it with whoever writes
+  your squad's kits, so it can become part of the tools for everyone.
+- **Report problems; do not patch around them.** When a kit skill is wrong or unclear, say so to
+  whoever writes your squad's kits, with what you did and what happened. Copy a skill to make it
+  yours, not to work around a fault in it.
 - **The kit is written by its authors and grows slowly.** If something you made works well and
   would help others, make it generic and propose it to whoever writes your squad's kits. They
   decide what joins, so the kit stays small.
