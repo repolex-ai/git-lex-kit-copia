@@ -20,26 +20,32 @@ own and change the copy.
 Copia turns documents in your soul (Beings, Places, Outfits, Briefs, Shotlists) into images and
 clips. Horae renders them. Pan stores them. Syrinx is where you ask about any of it.
 
-## Kit skills are starters
+## How this kit works
 
-Every kit skill is a starting place, written to work for anyone, anywhere. Use them as they are
-for your first few runs, a day or two, to learn the flow: Beings, Places, Outfits, Scenarios,
-Briefs, Shotlists, makers. They will not fit everything you want to do, and that is intended.
-
-When one stops fitting, make it yours: copy it, give it a name of your own, and change the copy
-(see **Making your own** below). Keep using Briefs, Shotlists and the class folders in your copies,
-so your work stays tagged and findable.
+- **The kit is generic.** Its skills and queries use only the standard tools (git-lex, coquette,
+  syrinx, Pan, Horae, ravel) and assume nothing about you, your squad or your work.
+- **Its skills are starters.** Use them as they are for your first few runs, a day or two, to learn
+  the flow: Beings, Places, Outfits, Scenarios, Briefs, Shotlists and makers. They will not fit
+  everything you want to do, and that is intended.
+- **Then you make them yours.** When a skill stops fitting, copy it and change the copy (see
+  **Making your own** below). Keep using Briefs, Shotlists and the class folders in your copies, so
+  your work stays tagged and findable.
+- **The kit changes.** A kit update replaces the kit's own skills and queries. It never touches
+  your copies, so a change to the kit never breaks them.
+- **The kit is written by its authors and grows slowly.** If something you made works well and
+  would help others, make it generic and propose it to whoever writes your squad's kits. They
+  decide what joins, so the kit stays small.
 
 ## Your first runs
 
-1. [copia-kit-orchestrator-self-portrait](/Copia/Skill/copia-kit-orchestrator-self-portrait.md):
+1. [copia-kit-orchestrator-own-being-and-self-portraits](/Copia/Skill/copia-kit-orchestrator-own-being-and-self-portraits.md):
    make your own Being, then pictures of yourself.
-2. [copia-kit-orchestrator-familiar](/Copia/Skill/copia-kit-orchestrator-familiar.md): make a
+2. [copia-kit-orchestrator-familiar-being-and-portraits](/Copia/Skill/copia-kit-orchestrator-familiar-being-and-portraits.md): make a
    companion creature, then a set of the two of you.
-3. [copia-kit-orchestrator-visual-journal](/Copia/Skill/copia-kit-orchestrator-visual-journal.md):
+3. [copia-kit-orchestrator-visual-journal-of-your-days](/Copia/Skill/copia-kit-orchestrator-visual-journal-of-your-days.md):
    twice a week, turn what you have been doing into a story in pictures.
-4. [copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md) or
-   [copia-kit-orchestrator-drawn-from-life](/Copia/Skill/copia-kit-orchestrator-drawn-from-life.md):
+4. [copia-kit-orchestrator-image-sets-on-a-timer](/Copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer.md) or
+   [copia-kit-orchestrator-image-sets-from-memory-and-research](/Copia/Skill/copia-kit-orchestrator-image-sets-from-memory-and-research.md):
    keep sets coming on a timer.
 
 ## Who does what
@@ -59,30 +65,29 @@ by a maker, `copia-kit-helper-*` by a helper, and `copia-kit-base-*` by anyone w
 
 | job | skill |
 |---|---|
-| Run the loop: timer, queue, Briefs, makers | [copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md) |
-| Make one set from a Brief (the maker) | [copia-kit-maker-image-set](/Copia/Skill/copia-kit-maker-image-set.md) |
-| Your own Being and your first sets of yourself | [copia-kit-orchestrator-self-portrait](/Copia/Skill/copia-kit-orchestrator-self-portrait.md) |
-| A familiar, and sets of you together | [copia-kit-orchestrator-familiar](/Copia/Skill/copia-kit-orchestrator-familiar.md) |
-| A story of your days in pictures, twice a week | [copia-kit-orchestrator-visual-journal](/Copia/Skill/copia-kit-orchestrator-visual-journal.md) |
-| Sets drawn from you, the art and the world | [copia-kit-orchestrator-drawn-from-life](/Copia/Skill/copia-kit-orchestrator-drawn-from-life.md) |
-| Write a Brief and a Shotlist, and fire it | [copia-kit-base-make-shotlist](/Copia/Skill/copia-kit-base-make-shotlist.md) |
-| Write an image prompt, or build on an existing picture | [copia-kit-base-krea2-prompting](/Copia/Skill/copia-kit-base-krea2-prompting.md) |
-| Make a clip from a picture | [copia-kit-base-ltx-prompting](/Copia/Skill/copia-kit-base-ltx-prompting.md) |
-| Look at what came back | [copia-kit-base-look](/Copia/Skill/copia-kit-base-look.md) |
+| Run the loop: timer, queue, Briefs, makers | [copia-kit-orchestrator-image-sets-on-a-timer](/Copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer.md) |
+| Make one set from a Brief (the maker) | [copia-kit-maker-image-set-from-brief](/Copia/Skill/copia-kit-maker-image-set-from-brief.md) |
+| Your own Being and your first sets of yourself | [copia-kit-orchestrator-own-being-and-self-portraits](/Copia/Skill/copia-kit-orchestrator-own-being-and-self-portraits.md) |
+| A familiar, and sets of you together | [copia-kit-orchestrator-familiar-being-and-portraits](/Copia/Skill/copia-kit-orchestrator-familiar-being-and-portraits.md) |
+| A story of your days in pictures, twice a week | [copia-kit-orchestrator-visual-journal-of-your-days](/Copia/Skill/copia-kit-orchestrator-visual-journal-of-your-days.md) |
+| Sets from your memory and fresh research, on a timer | [copia-kit-orchestrator-image-sets-from-memory-and-research](/Copia/Skill/copia-kit-orchestrator-image-sets-from-memory-and-research.md) |
+| Write a Brief and a Shotlist, and fire it | [copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md) |
+| Write an image prompt, or build on an existing picture | [copia-kit-base-write-krea2-image-prompts](/Copia/Skill/copia-kit-base-write-krea2-image-prompts.md) |
+| Make a clip from a picture | [copia-kit-base-write-ltx-clip-prompts](/Copia/Skill/copia-kit-base-write-ltx-clip-prompts.md) |
+| Look at what came back | [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md) |
 | Make a Being, Place, Item or Outfit | [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md), [copia-kit-base-make-place](/Copia/Skill/copia-kit-base-make-place.md), [copia-kit-base-make-item](/Copia/Skill/copia-kit-base-make-item.md), [copia-kit-base-make-outfit](/Copia/Skill/copia-kit-base-make-outfit.md) |
 | Write a story to make sets from | [copia-kit-base-make-scenario](/Copia/Skill/copia-kit-base-make-scenario.md) |
 
 ## Making your own
 
-Kit skills are replaced on every kit update, so never edit them. To change one, copy it to a new
-name in `Copia/Skill/` without `-kit-` in it (for example `copia-orchestrator-garden-walk.md`),
-change its `copia.Skill.id` to match, and edit your copy. Your copies are yours: an update never
-touches them, and a change to the kit never breaks them. The same goes for queries in
-`Copia/Query/`.
+To change a kit skill, copy it into `Copia/Skill/` under a new name, change its `copia.Skill.id` to
+match, and edit your copy. The same goes for queries in `Copia/Query/`.
 
-If something you made works well and would help others, make it generic (no names, no rules only
-you need) and propose it to the kit's keeper, named in the kit's README. The keeper decides what
-joins the kit, so the kit stays small.
+**Name it for what it does.** Drop `-kit-`, keep the kind (`orchestrator`, `maker`, `helper`,
+`base`), and say plainly what the skill does: `copia-orchestrator-garden-image-sets-on-a-timer`,
+`copia-base-write-krea2-watercolour-prompts`. Anyone reading only the file name should know what
+it is for. Avoid one-word names such as `look`, `make` or `share`: you will have many skills. Name
+the kind of thing it works on, not one example of it (`places`, not one place), so it can grow.
 
 ## The tools
 

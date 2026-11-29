@@ -1,5 +1,5 @@
 ---
-copia.Skill.id: <copia/Skill/copia-kit-orchestrator-self-portrait>
+copia.Skill.id: <copia/Skill/copia-kit-orchestrator-own-being-and-self-portraits>
 copia.Skill.title: "Self-portrait"
 copia.Skill.description: "Your first sets: make your own Being, then self-portraits of it in a Place and an Outfit, written as a Brief and handed to a maker."
 copia.Skill.invocability: "both"
@@ -9,11 +9,11 @@ copia.Skill.cue:
   - "Making a first set"
 copia.Skill.relatedToId:
   - <copia/Skill/copia-kit-base-make-being>
-  - <copia/Skill/copia-kit-orchestrator-loop>
+  - <copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer>
 copia.Skill.kitManaged: true
 ---
 
-# copia-kit-orchestrator-self-portrait
+# copia-kit-orchestrator-own-being-and-self-portraits
 
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
@@ -51,17 +51,17 @@ Launch one general-purpose agent with this prompt, with the full path of your so
 filled in:
 
 ```
-Run the skill copia-kit-maker-image-set, in Copia/Skill/copia-kit-maker-image-set.md, with Brief <copia/Brief/<brief-id>>. Work from the soul repo at <the full path of your soul repo's root>.
+Run the skill copia-kit-maker-image-set-from-brief, in Copia/Skill/copia-kit-maker-image-set-from-brief.md, with Brief <copia/Brief/<brief-id>>. Work from the soul repo at <the full path of your soul repo's root>.
 ```
 
 When it returns, check the Shotlist as the loop does, then run `git lex save "<what was fired>"`.
 
 To keep making self-portraits, run
-[copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md) with self-portraits as
+[copia-kit-orchestrator-image-sets-on-a-timer](/Copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer.md) with self-portraits as
 its flow: a new Place, Outfit or Scenario each set.
 
 ## 5 · Look
 
 When the images have rendered, look at them with
-[copia-kit-base-look](/Copia/Skill/copia-kit-base-look.md). The set id is the Shotlist id. If they
+[copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md). The set id is the Shotlist id. If they
 do not look like you, change your Being's description and make the next set.

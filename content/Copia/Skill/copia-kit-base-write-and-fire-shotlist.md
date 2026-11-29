@@ -1,5 +1,5 @@
 ---
-copia.Skill.id: <copia/Skill/copia-kit-base-make-shotlist>
+copia.Skill.id: <copia/Skill/copia-kit-base-write-and-fire-shotlist>
 copia.Skill.title: "Make a Shotlist"
 copia.Skill.description: "How to write a Brief and a Shotlist, image or video, and fire it with coquette."
 copia.Skill.invocability: "both"
@@ -10,7 +10,7 @@ copia.Skill.cue:
 copia.Skill.kitManaged: true
 ---
 
-# copia-kit-base-make-shotlist
+# copia-kit-base-write-and-fire-shotlist
 
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
@@ -36,8 +36,8 @@ the set unless the Brief moves through the Place.
 
 ## 3 · Write the prompts
 
-Image prompts follow [copia-kit-base-krea2-prompting](/Copia/Skill/copia-kit-base-krea2-prompting.md);
-clip prompts follow [copia-kit-base-ltx-prompting](/Copia/Skill/copia-kit-base-ltx-prompting.md).
+Image prompts follow [copia-kit-base-write-krea2-image-prompts](/Copia/Skill/copia-kit-base-write-krea2-image-prompts.md);
+clip prompts follow [copia-kit-base-write-ltx-clip-prompts](/Copia/Skill/copia-kit-base-write-ltx-clip-prompts.md).
 
 ## 4 · Create the Shotlist
 
@@ -75,6 +75,9 @@ makes one 12-second clip from its picture; the only setting is `seed`. An Action
 
 Under `## Notes`, anything about this firing: what departed from the Brief, and why.
 
+`git lex create` writes more fields than the example shows. Fill the ones above; the others can
+stay empty.
+
 ## 5 · Read it back
 
 Read the whole list from the top. Check that each shot follows from the one before, and fix any
@@ -95,6 +98,7 @@ Then the same command without `-n`. The same command fires a video list.
 - `--aspect` is `portrait` (1664x2048), `square` (1856x1856) or `landscape` (2048x1664), and the
   `CROP:` in every line matches it. Leave `--aspect` off when any line starts from a picture.
 - `--batch N` makes N images per shot. `--variation` (0.0 to 1.0) sets how far they differ.
+- The whole list renders with one seed, so the variety in a set comes from the lines.
 
 ## 7 · Save
 

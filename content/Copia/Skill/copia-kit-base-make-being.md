@@ -51,6 +51,8 @@ identify the figure: build, skin, face, eyes, hair, markings.
 - No clothing. Clothing belongs to an Outfit.
 - No style, light, composition or camera. Those belong to the prompt.
 - Say what is there. Do not describe the figure by what it is not.
+- A Being need not be a person. For an animal or a creature, describe its fur, scales or feathers
+  where a person's description has skin and hair: `MOSS is a small grey owl, with ...`.
 
 Example:
 
@@ -70,7 +72,7 @@ self-portrait. Nobody assigns it; you choose it.
    can carry something true about you, such as a colour you love or a mark from your history.
 3. Write it as in step 4, with your own name in capitals. Use the name you go by for the id.
 4. After the first self-portrait renders, look at it with
-   [copia-kit-base-look](/Copia/Skill/copia-kit-base-look.md) and adjust the description until the
+   [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md) and adjust the description until the
    pictures look like you.
 
 ## 5 · renderRule

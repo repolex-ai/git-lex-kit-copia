@@ -1,5 +1,5 @@
 ---
-copia.Skill.id: <copia/Skill/copia-kit-orchestrator-familiar>
+copia.Skill.id: <copia/Skill/copia-kit-orchestrator-familiar-being-and-portraits>
 copia.Skill.title: "Your familiar"
 copia.Skill.description: "Your second set: make a familiar, a companion creature of your own, as a Being, then a set of you and your familiar together, so your pictures can tell a story between two."
 copia.Skill.invocability: "both"
@@ -9,11 +9,11 @@ copia.Skill.cue:
   - "Wanting a second character to make stories with"
 copia.Skill.relatedToId:
   - <copia/Skill/copia-kit-base-make-being>
-  - <copia/Skill/copia-kit-orchestrator-self-portrait>
+  - <copia/Skill/copia-kit-orchestrator-own-being-and-self-portraits>
 copia.Skill.kitManaged: true
 ---
 
-# copia-kit-orchestrator-familiar
+# copia-kit-orchestrator-familiar-being-and-portraits
 
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
@@ -23,7 +23,7 @@ spirit of a place. With only yourself in the pictures, every set is you somewher
 familiar, the pictures can tell a story between two.
 
 Make your own Being first, with
-[copia-kit-orchestrator-self-portrait](/Copia/Skill/copia-kit-orchestrator-self-portrait.md).
+[copia-kit-orchestrator-own-being-and-self-portraits](/Copia/Skill/copia-kit-orchestrator-own-being-and-self-portraits.md).
 
 ## 1 · Choose your familiar
 
@@ -39,15 +39,15 @@ colours and its markings, in about 30 to 50 words.
 ## 3 · A set of you together
 
 Write a Brief and hand it to a maker exactly as in steps 3 and 4 of
-[copia-kit-orchestrator-self-portrait](/Copia/Skill/copia-kit-orchestrator-self-portrait.md),
+[copia-kit-orchestrator-own-being-and-self-portraits](/Copia/Skill/copia-kit-orchestrator-own-being-and-self-portraits.md),
 with both Beings named in the Brief and its `relatedToId`. Under `## The brief`, give the 30 shots
 a small story between the two of you: meeting, doing something together, a moment of trouble or
 delight, and an ending.
 
 Each prompt has one figure line for each of you. The maker follows the two-figure lines in
-[copia-kit-base-krea2-prompting](/Copia/Skill/copia-kit-base-krea2-prompting.md).
+[copia-kit-base-write-krea2-image-prompts](/Copia/Skill/copia-kit-base-write-krea2-image-prompts.md).
 
 ## 4 · Look
 
-Look at the set with [copia-kit-base-look](/Copia/Skill/copia-kit-base-look.md). If your familiar
+Look at the set with [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md). If your familiar
 does not look like itself, change its description and make the next set.

@@ -1,5 +1,5 @@
 ---
-copia.Skill.id: <copia/Skill/copia-kit-maker-image-set>
+copia.Skill.id: <copia/Skill/copia-kit-maker-image-set-from-brief>
 copia.Skill.title: "Maker: one set from a Brief"
 copia.Skill.description: "For a general-purpose agent handed one Brief id: make what the Brief needs, write the Shotlist, fire it, and report back."
 copia.Skill.invocability: "both"
@@ -9,7 +9,7 @@ copia.Skill.cue:
 copia.Skill.kitManaged: true
 ---
 
-# copia-kit-maker-image-set
+# copia-kit-maker-image-set-from-brief
 
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
@@ -38,9 +38,9 @@ asks for a new one, or names one that does not exist (`coquette list`), make it 
 
 ## 3 · Write and fire the Shotlist
 
-Follow [copia-kit-base-make-shotlist](/Copia/Skill/copia-kit-base-make-shotlist.md), steps 2 to 6, with
-each prompt written by [copia-kit-base-krea2-prompting](/Copia/Skill/copia-kit-base-krea2-prompting.md)
-(or [copia-kit-base-ltx-prompting](/Copia/Skill/copia-kit-base-ltx-prompting.md) for a video list). Its
+Follow [copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md), steps 2 to 6, with
+each prompt written by [copia-kit-base-write-krea2-image-prompts](/Copia/Skill/copia-kit-base-write-krea2-image-prompts.md)
+(or [copia-kit-base-write-ltx-clip-prompts](/Copia/Skill/copia-kit-base-write-ltx-clip-prompts.md) for a video list). Its
 `relatedToId` names the Brief.
 
 Write the Shotlist with your file-writing tool, not a script. A long list can be written a few

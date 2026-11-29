@@ -1,5 +1,5 @@
 ---
-copia.Skill.id: <copia/Skill/copia-kit-base-krea2-prompting>
+copia.Skill.id: <copia/Skill/copia-kit-base-write-krea2-image-prompts>
 copia.Skill.title: "Krea2 prompting"
 copia.Skill.description: "How to write a krea2 image prompt: the labeled sections and what goes in each."
 copia.Skill.invocability: "both"
@@ -9,7 +9,7 @@ copia.Skill.cue:
 copia.Skill.kitManaged: true
 ---
 
-# copia-kit-base-krea2-prompting
+# copia-kit-base-write-krea2-image-prompts
 
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
@@ -50,8 +50,8 @@ Who and where, short and direct: *An image of a woman near a tall window.*
 
 ## The figure lines
 
-One line per figure, labeled to match the subject. One woman is `WOMAN`; two are `WOMAN1` and
-`WOMAN2`; two elephants are `ELEPHANT1` and `ELEPHANT2`.
+One line per figure, labeled with what the figure is: `WOMAN`, `MAN`, `PERSON`, `OWL`, `ROBOT`.
+Two of a kind are numbered: `WOMAN1` and `WOMAN2`; a woman and an owl are `WOMAN` and `OWL`.
 
 - Describe only what is visible: body, skin, hair, eyes, what is worn. Not what the figure is doing.
 - With two figures, a feature only one has (a tail, wings, horns) can move to the other. In the
@@ -78,8 +78,11 @@ The action, what each figure is touching, and each face's expression.
 
 - Refer to figures by their labels, never by pronouns: `WOMAN2's cup`, not *her cup*.
 - Name an expression for each face in frame: *WOMAN1 is smiling.*
+- Use only what the Being, Outfit and Place really have: no sleeves to push up on a sleeveless
+  shirt.
 - Name two or three objects at most, only those a figure is touching or beside. Every object
-  named takes space in the frame. A Place's renderRule that asks for more wins over this default.
+  named takes space in the frame. From a Place's description, keep only the two or three things
+  this shot needs; a Place's renderRule that asks for more wins over this default.
 - An action may only touch something the prompt has already named.
 
 ## COMPOSITION
@@ -87,7 +90,8 @@ The action, what each figure is touching, and each face's expression.
 Lens, position and framing, in four short fragments or fewer: *85mm lens, from above, close-up.*
 
 - Default to close-up.
-- Say which way each figure is facing.
+- Say which way each figure is facing. To show one side of a face or body, name it: *three-quarter
+  view, the left cheek toward the camera*.
 - In a sequence, a change of facing needs the turn in between written as its own shots.
 
 ## LIGHT
@@ -103,7 +107,8 @@ the image. Do not tie the light to an object or a figure: *from behind*, not *fr
 
 ## STYLE
 
-Default: `photo realistic, reminiscent of <artist>, natural skin texture, subtle film grain`.
+Default: `photo realistic, reminiscent of <artist>, natural skin texture, subtle film grain`. For a
+figure with fur, scales or feathers, write that texture instead of skin.
 
 Name an artist, not a medium. Medium words (`oil on canvas`, `watercolour`, `ink`,
 `illustration`) override `photo realistic`. Use one only when the image should be that medium.

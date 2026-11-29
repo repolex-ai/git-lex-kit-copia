@@ -35,6 +35,7 @@ git lex create item <item-id>
 | `copia.Item.id` | `<copia/Item/<item-id>>` |
 | `copia.Item.itemId` | `"<item-id>"` |
 | `copia.Item.itemName` | the short name |
+| `copia.Item.title` | the same short name; `coquette list` shows it |
 | `copia.Item.itemDescription` | what it looks like |
 | `copia.Item.affordance` | `wearable` (a garment), `holdable` (carried in the hand) or `prop` (stays in place) |
 | `copia.Item.renderRule` | optional: a correction for prompts that name this Item |

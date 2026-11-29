@@ -1,5 +1,5 @@
 ---
-copia.Skill.id: <copia/Skill/copia-kit-base-ltx-prompting>
+copia.Skill.id: <copia/Skill/copia-kit-base-write-ltx-clip-prompts>
 copia.Skill.title: "LTX prompting"
 copia.Skill.description: "How to write an LTX image-to-video prompt and make 12-second clips with coquette."
 copia.Skill.invocability: "both"
@@ -11,7 +11,7 @@ copia.Skill.relatedToId:
 copia.Skill.kitManaged: true
 ---
 
-# copia-kit-base-ltx-prompting
+# copia-kit-base-write-ltx-clip-prompts
 
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
@@ -50,7 +50,7 @@ coquette video "<who and where. the motion.>" --source-img-id <id> --set-id <set
 ```
 
 Many clips: write a video Shotlist with
-[copia-kit-base-make-shotlist](/Copia/Skill/copia-kit-base-make-shotlist.md), one line per clip:
+[copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md), one line per clip:
 
 ```
 <pan/Image/<id>>: <who and where. the motion.>

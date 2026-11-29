@@ -1,5 +1,5 @@
 ---
-copia.Skill.id: <copia/Skill/copia-kit-base-look>
+copia.Skill.id: <copia/Skill/copia-kit-base-look-at-and-score-images>
 copia.Skill.title: "Look at an image"
 copia.Skill.description: "How to find the images in a set, open one, score it, and record a FamiliarLookNote."
 copia.Skill.invocability: "both"
@@ -12,7 +12,7 @@ copia.Skill.relatedToId:
 copia.Skill.kitManaged: true
 ---
 
-# copia-kit-base-look
+# copia-kit-base-look-at-and-score-images
 
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).

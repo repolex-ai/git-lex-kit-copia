@@ -1,5 +1,5 @@
 ---
-copia.Skill.id: <copia/Skill/copia-kit-orchestrator-loop>
+copia.Skill.id: <copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer>
 copia.Skill.title: "Copia orchestration"
 copia.Skill.description: "The orchestration loop, run in the main thread: a timer, a check of the render queue, and a Brief handed to one maker whenever the queue is low."
 copia.Skill.invocability: "both"
@@ -12,7 +12,7 @@ copia.Skill.relatedToId:
 copia.Skill.kitManaged: true
 ---
 
-# copia-kit-orchestrator-loop
+# copia-kit-orchestrator-image-sets-on-a-timer
 
 **A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
 own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
@@ -23,15 +23,15 @@ clear: makers do the making. Who does what is in
 
 ## Defaults
 
-These are starting points. Change them for your flow; queue timing varies with how many souls are
-rendering.
+These are starting points. Change them for your flow: how fast sets render depends on your render
+server and on how many others share its queue.
 
 - **Floor:** 10 items waiting. Below it, start a new set.
 - **Set size:** 30 shots. Keep the set well above the floor, so that the set you just fired does
   not read as a low queue on the next tick.
 - **Timer:** every 30 minutes.
-- **Render rate:** about 35 seconds per still and about 3 minutes per 12-second clip, measured
-  2026-11-25. Waiting in the queue comes on top: every soul shares it, in priority order.
+- **Render rate:** measure your own. Fire one set, then run the queue query a few times and
+  note how fast the count falls. Set the floor and the timer from that.
 
 ## Session start
 
@@ -67,7 +67,7 @@ rendering.
      path of your soul repo's root filled in:
 
      ```
-     Run the skill copia-kit-maker-image-set, in Copia/Skill/copia-kit-maker-image-set.md, with Brief <copia/Brief/<brief-id>>. Work from the soul repo at <the full path of your soul repo's root>.
+     Run the skill copia-kit-maker-image-set-from-brief, in Copia/Skill/copia-kit-maker-image-set-from-brief.md, with Brief <copia/Brief/<brief-id>>. Work from the soul repo at <the full path of your soul repo's root>.
      ```
 4. **When the maker returns:** read the Shotlist it names. Check that it has the number of lines
    the Brief asked for, that its lines use the Being, Place and Outfit the Brief named, and what
@@ -77,5 +77,5 @@ rendering.
 
 ## Looking
 
-Look at what came back with [copia-kit-base-look](/Copia/Skill/copia-kit-base-look.md), when you choose to.
+Look at what came back with [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md), when you choose to.
 Looking is not part of the tick.
