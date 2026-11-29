@@ -59,7 +59,8 @@ server and on how many others share its queue.
    syrinx also prints a line such as `caller unidentified; squaddie <name> of <squad>`: that is
    normal, and the answer below it is still yours.
 
-2. **At or above the floor, or a maker still running:** do nothing this tick.
+2. **At or above the floor, or a maker still running:** do nothing this tick. Do not save while a
+   maker is running: a save takes every changed file, the maker's half-written ones too.
 3. **Below the floor:** write a take and a Brief, and launch one maker.
    - Write a new ScenarioTake of the flow's Scenario, then its Brief, as in steps 1 and 2 of
      [copia-kit-base-write-and-fire-shotlist](/Copia/Skill/copia-kit-base-write-and-fire-shotlist.md).
