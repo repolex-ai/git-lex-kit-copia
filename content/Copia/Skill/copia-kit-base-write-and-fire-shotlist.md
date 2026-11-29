@@ -81,7 +81,8 @@ stay empty.
 ## 5 · Read it back
 
 Read the whole list from the top. Check that each shot follows from the one before, and fix any
-line that jumps.
+line that jumps. Check each line against the prompt skill's rules (labels, never pronouns) and fix
+it now: Notes are for choices made, not for work still to do.
 
 ## 6 · Fire it
 
