@@ -35,7 +35,8 @@ fired without the whole chain
 
 ## 2 · Gather the objects
 
-Read the Being, Place and Outfit the Brief names, in full. If one exists but a field the prompts
+Read the Being, Place and Outfit the Brief names, in full. Nothing looks them up when a line is sent: a name and
+its description reach the picture only as the words you copy into each line. If one exists but a field the prompts
 need is empty (a name or a description), fill that field and list it in your report. If the Brief
 asks for a new one, or names one that does not exist (no file `Copia/<Being, Place or Outfit>/<id>.md`), make it, and add it to the
 `relatedToId` of both the take and the Brief. Make it with
