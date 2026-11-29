@@ -54,8 +54,6 @@ One line per figure, labeled with what the figure is: `WOMAN`, `MAN`, `PERSON`, 
 Two of a kind are numbered: `WOMAN1` and `WOMAN2`; a woman and an owl are `WOMAN` and `OWL`.
 
 - Describe only what is visible: body, skin, hair, eyes, what is worn. Not what the figure is doing.
-- With two figures, a feature only one has (a tail, wings, horns) can move to the other. In the
-  other figure's line, say what it has in that place: `with two bare legs and two bare feet`.
 - To use a Being, put its name in capitals first, then its description:
   `WOMAN: MARA. MARA is a woman, slender, …`. Everywhere after the figure line, use the label:
   `WOMAN is holding the cup`, not `MARA is holding the cup`.
@@ -65,8 +63,6 @@ Two of a kind are numbered: `WOMAN1` and `WOMAN2`; a woman and an owl are `WOMAN
   held, `holding a small dog-eared notebook`.
 - To use a Place, write its name in capitals in `SUBJECT`, and put the parts of its description
   that are in frame in `CONTEXT`.
-- A name in capitals can be written into the picture as text wherever the scene has labels, signs
-  or stitching: on drawer labels, a sign, a sleeve. Check for it when you look.
 - coquette sends the prompt exactly as written: a name alone renders nothing, so the description
   always follows it. CoPIA records the names it finds in the prompt with the image.
 - Write the name as a short phrase without dates or commas: a Place named "Old harbour, about
@@ -92,14 +88,10 @@ The action, what each figure is touching, and each face's expression.
 
 ## COMPOSITION
 
-Lens, position and framing, in four short fragments or fewer, plus one facing for each figure:
-*85mm lens, from above, close-up, WOMAN facing left, OWL facing the viewer.*
+Lens, position and framing, in four short fragments or fewer: *85mm lens, from above, close-up.*
 
 - Default to close-up.
-- Say which way each figure is facing. To show one side of a face or body, name it: *three-quarter
-  view, the left cheek toward the viewer*.
-- Facing the viewer draws the eyes to the viewer too. When the figure looks elsewhere, write its
-  facing as a direction (*facing left*) and say where it looks in `CONTEXT`.
+- Say which way each figure is facing.
 - In a sequence, a change of facing needs the turn in between written as its own shots.
 
 ## LIGHT
@@ -118,15 +110,8 @@ the image. Do not tie the light to an object or a figure: *from behind*, not *fr
 Default: `photo realistic, reminiscent of <artist>, natural skin texture, subtle film grain`. For a
 figure with fur, scales or feathers, write that texture instead of skin.
 
-For a first portrait, a painted or illustrated style is easier to get right than a realistic one.
-
-Name an artist, not a medium, to keep a picture photo realistic. Medium words (`oil on canvas`, `watercolour`, `ink`,
+Name an artist, not a medium. Medium words (`oil on canvas`, `watercolour`, `ink`,
 `illustration`) override `photo realistic`. Use one only when the image should be that medium.
-
-A style letters the picture where its originals do, using the names in capitals: captioned media
-(natural-history plates, posters, prints) get a caption, and signed media (easel oils, pastels) get
-a signature. Telling the edges to be plain does not stop it. Unsigned traditions, such as fresco,
-wall painting and floor mosaic, stay clean.
 
 ## CROP
 
