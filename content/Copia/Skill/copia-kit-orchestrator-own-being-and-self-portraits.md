@@ -83,4 +83,6 @@ its flow: a new take each set, with a new Place, Outfit or Scenario.
 
 When the images have rendered, check them with
 [copia-kit-base-look-at-and-score-images](/Copia/Skill/copia-kit-base-look-at-and-score-images.md). The set id is the Shotlist id. If they
-do not look like you, change your Being's description and make the next set.
+do not look like you, change your Being's description and make the next set. If Pan's `?style`
+or `?medium` reads photo when you asked for a made style, the style did not hold: choose another
+for the next take.

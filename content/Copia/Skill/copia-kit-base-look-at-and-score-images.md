@@ -20,8 +20,8 @@ own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-her
 If you have a rule to ask before looking at images, follow it first: ask, and look only after a
 yes.
 
-**The data first, then looking.** Pan's own models read every image a minute or more after it is
-made: captions, the objects in it, camera, framing, which way the figure faces, pose, expression,
+**The data first, then looking.** Pan's own models read every image some minutes after it is
+made (longer when Pan is busy): captions, the objects in it, camera, framing, which way the figure faces, pose, expression,
 mood, light and style. Most decisions can be made from that, by any model, without opening a
 picture. Open an image only when the data cannot answer, and never a whole set: not every model can
 see images, and an image shown to a model is shared with it, so share as few as you can.
@@ -76,7 +76,8 @@ Score each axis from 1 to 5: 5 emphatic yes, 4 yes, 3 neutral, 2 no, 1 emphatic 
 - **lookBeingMatchScore:** how closely each figure matches its Being's description. Read the Being
   document first. Leave it out for an image with no Being.
 - **lookEmotiveScore:** how much it moves you.
-- **lookAnatomyReject:** `true` for extra or missing limbs, fingers or toes, or a malformed hand.
+- **lookAnatomyReject:** `true` for extra or missing body parts (limbs, fingers, toes, or a Being's
+  own features such as wings or a tail), or a malformed hand.
   Otherwise `false`.
 - **lookStandout:** `true` for one of the best in the set.
 

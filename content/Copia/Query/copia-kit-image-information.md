@@ -22,7 +22,7 @@ One row: what Pan's own models made of the image. Read this before opening any p
 questions (is the figure there, which way does it face, is the light right, did the prompt's
 words come out) are answered here.
 
-- Pan fills these in a minute or more after the image is made. `?ready` is empty until it has; run
+- Pan fills these in some minutes after the image is made, longer when Pan is busy. `?ready` is empty until it has; run
   the query again later.
 - The scores (`?technicalScore`, `?aestheticScore`, `?anatomyScore`, 0 to 100) are provisional:
   read their critiques, and do not rank by them.

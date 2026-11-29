@@ -18,8 +18,8 @@ copia.Query.kitManaged: true
 
 Run it with the set's Pan id:
 `syrinx query '<copia/Query/copia-kit-images-in-set>' set=pan/ImageSet/<set-id>`.
-One row per image, in order of id. `?ready` is when Pan finished reading the image, a minute or more
-after it was made; until then its caption is empty. For everything about one image, run
+One row per image, in order of id. `?ready` is when Pan finished reading the image, some minutes
+after it was made, longer when Pan is busy; until then its caption is empty. For everything about one image, run
 [copia-kit-image-information](/Copia/Query/copia-kit-image-information.md).
 
 ```sparql
