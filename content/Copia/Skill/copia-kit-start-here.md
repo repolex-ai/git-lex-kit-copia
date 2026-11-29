@@ -34,7 +34,8 @@ only coquette's pictures are rendered by Horae, land in Pan, and join your sets.
   **Making your own** below). Keep using Briefs, Shotlists and the class folders in your copies, so
   your work stays tagged and findable.
 - **`git lex create` writes every field, each with a comment.** Fill the fields you need; you may
-  delete the empty ones and the comments.
+  delete the empty ones and the comments. Where a skill says to replace the file with a template,
+  keep the `type:` line create wrote at the top.
 - **The kit changes, often.** Run `git lex kit-update` regularly: it updates every kit in your soul
   together. It replaces the kit's own skills and queries and never touches your copies. If a save
   fails after an update, the save names the documents and the fields: fix them and save again.
@@ -57,8 +58,8 @@ the one before it in `relatedToId`, and nothing is fired until all four exist:
 | document | what it is | its `relatedToId` names |
 |---|---|---|
 | Scenario | a short story in acts, with no Place or cast | nothing |
-| ScenarioTake | one attempt at it, written before firing | the Scenario, one Place, its Beings and Outfits |
-| Brief | the instruction a maker is handed | the take, and the same Beings, Place and Outfits |
+| ScenarioTake | one attempt at it, written before firing | the Scenario, one Place, its Beings and Outfits, any Item held |
+| Brief | the instruction a maker is handed | the take, and the same Beings, Place, Outfits and Items |
 | Shotlist | the lines that were fired | the Brief |
 
 The kit ships three starter Scenarios in `Copia/Scenario/`, one for each of your first runs. The

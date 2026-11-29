@@ -12,7 +12,7 @@
 <https://repolex.ai/ontology/copia> a owl:Ontology ;
     rdfs:label "Copia Kit Ontology" ;
     rdfs:comment "The agent's curated outward face + the CoPIA render data model. Soul-adapter. Optional add-on for soul." ;
-    owl:versionInfo "0.48.6" ;
+    owl:versionInfo "0.48.7" ;
     owl:imports <https://repolex.ai/ontology/soul/> .
 
 copia:AffordanceValue a rdfs:Datatype ;
@@ -832,7 +832,7 @@ copia:lookBeingMatchScore a owl:DatatypeProperty ;
 
 copia:lookAnatomyReject a owl:DatatypeProperty ;
     rdfs:label "look: anatomy reject" ;
-    rdfs:comment "Hard gate: true means disqualified on anatomy whatever it scores elsewhere. Set it only when true." ;
+    rdfs:comment "Hard gate: true means disqualified on anatomy whatever it scores elsewhere; false otherwise." ;
     rdfs:domain copia:FamiliarLookNote ;
     rdfs:range xsd:boolean .
 

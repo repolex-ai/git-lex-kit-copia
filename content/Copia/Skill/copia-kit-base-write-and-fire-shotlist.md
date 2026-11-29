@@ -22,8 +22,8 @@ document names the one before it in `relatedToId`:
 
 | document | its `relatedToId` names |
 |---|---|
-| ScenarioTake | the Scenario, one Place, every Being and every Outfit it uses |
-| Brief | the ScenarioTake, and the same Beings, Place and Outfits |
+| ScenarioTake | the Scenario, one Place, every Being and every Outfit it uses, and any Item held |
+| Brief | the ScenarioTake, and the same Beings, Place, Outfits and Items |
 | Shotlist | the Brief |
 
 Nothing is fired until all four exist and link each other. Anyone can then answer, for any
