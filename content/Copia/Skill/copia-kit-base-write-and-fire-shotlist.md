@@ -41,6 +41,7 @@ git lex create scenariotake <take-id>
 
 ```markdown
 ---
+type: ScenarioTake
 copia.ScenarioTake.id: <copia/ScenarioTake/<take-id>>
 copia.ScenarioTake.title: "<a short name>"
 copia.ScenarioTake.relatedToId:
@@ -71,6 +72,7 @@ Replace the file it makes with this, filled in:
 
 ```markdown
 ---
+type: Brief
 copia.Brief.id: <copia/Brief/<brief-id>>
 copia.Brief.title: "<a short name>"
 copia.Brief.relatedToId:
@@ -109,6 +111,7 @@ git lex create shotlist <shotlist-id>
 
 ```markdown
 ---
+type: Shotlist
 copia.Shotlist.id: <copia/Shotlist/<shotlist-id>>
 copia.Shotlist.title: "<name>"
 copia.Shotlist.shotlistMedium: image

@@ -60,7 +60,7 @@ identify the figure: build, skin, face, eyes, hair, markings.
 Example:
 
 ```yaml
-copia.Being.beingDescription: "MARA is a woman, slender, with an oval face, brown skin, dark brown eyes and short black curly hair, a small scar through her left eyebrow."
+copia.Being.beingDescription: "MARA is a woman, slender, with an oval face, brown skin, dark brown eyes and short black curly hair, a small scar through the left eyebrow."
 ```
 
 ## Your own Being

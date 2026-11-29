@@ -94,6 +94,7 @@ Replace the file it makes with this, filled in, keeping the `author` line it wro
 
 ```markdown
 ---
+type: FamiliarLookNote
 copia.FamiliarLookNote.id: <copia/FamiliarLookNote/<yyyymmdd>-<image id>>
 copia.FamiliarLookNote.author: "<as git lex create wrote it>"
 copia.FamiliarLookNote.relatedToId: <pan/Image/<image id>>

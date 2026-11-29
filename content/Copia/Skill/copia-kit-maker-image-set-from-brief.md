@@ -37,7 +37,7 @@ fired without the whole chain
 
 Read the Being, Place and Outfit the Brief names, in full. If one exists but a field the prompts
 need is empty (a name or a description), fill that field and list it in your report. If the Brief
-asks for a new one, or names one that does not exist (`coquette list`), make it, and add it to the
+asks for a new one, or names one that does not exist (no file `Copia/<Being, Place or Outfit>/<id>.md`), make it, and add it to the
 `relatedToId` of both the take and the Brief. Make it with
 [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md),
 [copia-kit-base-make-place](/Copia/Skill/copia-kit-base-make-place.md) or
