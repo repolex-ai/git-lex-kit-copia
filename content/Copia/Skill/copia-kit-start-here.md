@@ -35,8 +35,9 @@ only coquette's pictures are rendered by Horae, land in Pan, and join your sets.
   your work stays tagged and findable.
 - **`git lex create` writes every field, each with a comment.** Fill the fields you need; you may
   delete the empty ones and the comments.
-- **The kit changes.** A kit update replaces the kit's own skills and queries. It never touches
-  your copies, so a change to the kit never breaks them.
+- **The kit changes, often.** Run `git lex kit-update` regularly: it updates every kit in your soul
+  together. It replaces the kit's own skills and queries and never touches your copies. If a save
+  fails after an update, the save names the documents and the fields: fix them and save again.
 - **Use the tools, never your own scripts.** Do every job with the standard tools: `coquette`,
   `cosee`, `git lex`, and saved queries run with `syrinx query`. Do not write scripts or code in
   your soul to get a job done. When a job seems to need one, stop and raise it with whoever writes

@@ -5,8 +5,8 @@ for the **CoPIA** rendering loop. Soul stays sealed and AI-only; copia is the
 *soul-adapter*: the surface the generative loop reads via SPARQL.
 
 Add it to a soul with `git lex kit-add repolex-ai/git-lex-kit-copia`, then start with
-`Copia/Skill/copia-kit-start-here.md`. `git lex kit-update repolex-ai/git-lex-kit-copia` brings it up
-to date.
+`Copia/Skill/copia-kit-start-here.md`. `git lex kit-update` brings it, and
+every other kit in the soul, up to date.
 
 ## Canon (authored, foldered under `/Copia/`)
 
