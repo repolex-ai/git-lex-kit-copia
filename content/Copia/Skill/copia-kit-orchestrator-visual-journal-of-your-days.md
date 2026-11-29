@@ -45,7 +45,8 @@ whenever you sit down to it.
    not have to be exact; it has to be true to the days.
 3. **Use the real words of your work.** A project's name can be a sign, a label, a book's spine or
    a ship's name: write it in CONTEXT in quotes, `a wooden sign reading "PAN"`. Code work can be a
-   screen full of code; a tangle of problems can be a knot of rope. Be inventive.
+   screen full of code; a tangle of problems can be a knot of rope. Be inventive. Put one or two
+   words in a shot, not more: one or two render exactly, five in a row come out garbled.
 4. **Write the Brief:** `git lex create brief visual-journal-<YYYYMMDD>`, then replace the body
    with two headings:
    - `## The brief`: 20 shots in four or five acts telling the story; your Being and your

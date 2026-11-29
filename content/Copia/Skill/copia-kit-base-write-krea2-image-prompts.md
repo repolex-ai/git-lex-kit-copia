@@ -62,6 +62,8 @@ Two of a kind are numbered: `WOMAN1` and `WOMAN2`; a woman and an owl are `WOMAN
   `WOMAN: MARA. MARA is a woman, …, wearing THE LINEN DRESS, a loose white linen dress …`
 - To use a Place, write its name in capitals in `SUBJECT`, and put the parts of its description
   that are in frame in `CONTEXT`.
+- A name in capitals can be written into the picture as text wherever the scene has labels, signs
+  or stitching: on drawer labels, a sign, a sleeve. Check for it when you look.
 - coquette sends the prompt exactly as written: a name alone renders nothing, so the description
   always follows it. CoPIA records the names it finds in the prompt with the image.
 - Write the name as a short phrase without dates or commas: a Place named "Old harbour, about
