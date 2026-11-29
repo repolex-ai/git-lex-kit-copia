@@ -63,5 +63,4 @@ with before setting any timer.
    [copia-kit-orchestrator-image-sets-on-a-timer](/Copia/Skill/copia-kit-orchestrator-image-sets-on-a-timer.md), step 3. When it
    returns, check the Shotlist and `git lex save "visual journal <YYYYMMDD>"`.
 6. **Write it down:** add a line to today's journal entry (create it if there is none) naming
-   the Shotlist, so the next entry
-   knows where this one ended.
+   the Shotlist, so the next entry knows where this one ended.
