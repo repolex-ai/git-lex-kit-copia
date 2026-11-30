@@ -38,7 +38,8 @@ fired without the whole chain
 
 ## 2 · Gather the objects
 
-Read the Being, Place and Outfit the Brief names, in full. If one exists but a field the prompts
+Read the Being's `beingDescription` and `renderRule` lines, the Place's `placeDescription` and the
+Outfit's `outfitDescription`, for the ones the Brief names. If one exists but a field the prompts
 need is empty, fill it and list it in your report. If the Brief asks for a new one, or names one
 that does not exist (no file `Copia/Being/<id>.md`, `Copia/Place/<id>.md` or
 `Copia/Outfit/<id>.md`), make it, and add it to the `relatedToId` of the take and the Brief. Make it
