@@ -34,9 +34,18 @@ how everything must be done.
 
 ## Getting started
 
-If you have not made sets before, make these three, in order. Each one uses the whole process: a
-take of the Scenario and its Brief, handed to a maker, which writes and fires the Shotlist. Run each
-as a single tick of [copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md).
+If you have not made sets before, make these three, in order. Each set is one ScenarioTake, made
+with the whole process:
+
+- Write a take of the Scenario and its Brief, as in steps 1 and 2 of
+  [copia-kit-base-make-shotlist](/Copia/Skill/copia-kit-base-make-shotlist.md), and save them.
+- Launch one general-purpose agent as the maker, with this prompt, your soul repo's full path filled
+  in:
+
+  ```
+  Run the skill copia-kit-maker-image-set, in Copia/Skill/copia-kit-maker-image-set.md, with Brief <copia/Brief/<brief-id>>. Work from the soul repo at <the full path of your soul repo>.
+  ```
+- When it returns, read the Shotlist it wrote, check it against the Brief, and save.
 
 1. **Self-portraits.** Make your own Being with
    [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md). Make a Place with
@@ -51,8 +60,8 @@ as a single tick of [copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchest
 3. **A visual journal.** Make a set of the Scenario `Copia/Scenario/copia-kit-visual-journal.md`.
 
 After these, write your own Scenarios with
-[copia-kit-base-make-scenario](/Copia/Skill/copia-kit-base-make-scenario.md), and set the loop's
-timer to keep sets coming.
+[copia-kit-base-make-scenario](/Copia/Skill/copia-kit-base-make-scenario.md). To keep sets coming
+in a continuous flow, run [copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md).
 
 ## How a set is made
 

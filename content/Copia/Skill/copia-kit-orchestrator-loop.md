@@ -36,9 +36,9 @@ rendering.
 
 1. Decide what this flow makes: which Scenario and which maker skill. Write it in today's journal
    entry, so the next session can pick the flow up after the timer is gone.
-2. To keep sets coming, set one recurring timer, every 30 minutes, with your harness's scheduler.
-   Its text names this skill and what the flow makes, so a tick knows what to do. Delete any older
-   timer for the same flow first. For a single set, skip this step.
+2. Set one recurring timer, every 30 minutes, with your harness's scheduler. Its text names this
+   skill and what the flow makes, so a tick knows what to do. Delete any older timer for the same
+   flow first.
 3. Run one tick now.
 
 ## Each tick
