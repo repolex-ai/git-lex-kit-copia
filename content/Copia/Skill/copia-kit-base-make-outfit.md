@@ -11,14 +11,9 @@ copia.Skill.kitManaged: true
 
 # copia-kit-base-make-outfit
 
-**A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
-own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
+**This skill is kit managed. Do not edit or change. Edits will be discarded.**
 
 An Outfit is a named set of garments worn together. Each garment is its own Item.
-
-Every ScenarioTake names at least one Outfit. A figure that wears nothing, such as an animal, still
-gets one: an Outfit called `bare`, with outfitName `BARE`, an outfitDescription such as "nothing
-worn", and no Items. Make it once and name it in every take where nothing is worn.
 
 ## 1 · Check what exists
 
@@ -44,7 +39,6 @@ git lex create outfit <outfit-id>
 | `copia.Outfit.id` | `<copia/Outfit/<outfit-id>>` |
 | `copia.Outfit.outfitId` | `"<outfit-id>"` |
 | `copia.Outfit.outfitName` | the name written in prompts, in capitals |
-| `copia.Outfit.title` | a short name; `coquette list` shows it |
 | `copia.Outfit.outfitDescription` | the outfit as worn, outermost layer first |
 | `copia.Outfit.relatedToId` | each Item, one per line: `<copia/Item/<item-id>>` |
 | `copia.Outfit.cue` | optional: when the outfit is worn |
@@ -73,5 +67,3 @@ copia.Outfit.relatedToId:
 ```bash
 git lex save "made <outfit-id>"
 ```
-
-A maker skips this step; the orchestrator saves.

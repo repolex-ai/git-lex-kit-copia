@@ -11,8 +11,7 @@ copia.Skill.kitManaged: true
 
 # copia-kit-base-make-place
 
-**A kit starter skill.** A kit update replaces it, so do not edit it: copy it to a name of your
-own and change the copy ([copia-kit-start-here](/Copia/Skill/copia-kit-start-here.md)).
+**This skill is kit managed. Do not edit or change. Edits will be discarded.**
 
 A Place is a location that can be named in a prompt.
 
@@ -35,7 +34,6 @@ git lex create place <place-id>
 | `copia.Place.id` | `<copia/Place/<place-id>>` |
 | `copia.Place.placeId` | `"<place-id>"` |
 | `copia.Place.placeName` | the name written in prompts, in capitals |
-| `copia.Place.title` | a short name; `coquette list` shows it |
 | `copia.Place.placeDescription` | where it is, what is in it, and the light |
 | `copia.Place.cue` | optional: what happens here |
 | `copia.Place.renderRule` | optional: a correction for prompts that name this Place |
@@ -60,5 +58,3 @@ copia.Place.placeDescription: "a small walled back garden with a brick path, rai
 ```bash
 git lex save "made <place-id>"
 ```
-
-A maker skips this step; the orchestrator saves.

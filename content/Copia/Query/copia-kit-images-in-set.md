@@ -18,17 +18,14 @@ copia.Query.kitManaged: true
 
 Run it with the set's Pan id:
 `syrinx query '<copia/Query/copia-kit-images-in-set>' set=pan/ImageSet/<set-id>`.
-One row per image, in order of id. `?ready` is when Pan finished reading the image, some minutes
-after it was made, longer when Pan is busy; until then its caption is empty. For everything about one image, run
-[copia-kit-image-information](/Copia/Query/copia-kit-image-information.md).
+One row per image, in order of id. An image not yet rated or captioned has those columns empty.
 
 ```sparql
 PREFIX pan: <https://repolex.ai/ontology/pan/>
-SELECT ?image ?ready ?rating ?caption
+SELECT ?image ?rating ?caption
 WHERE {
   ?image a pan:Image ;
          pan:relatedToId ?set .
-  OPTIONAL { ?image pan:enrichmentCompleteDate ?ready }
   OPTIONAL { ?image pan:rating ?rating }
   OPTIONAL { ?image pan:shortCaption ?caption }
 }

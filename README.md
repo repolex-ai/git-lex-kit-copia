@@ -4,10 +4,6 @@ Optional add-on for soul. The agent's curated outward face **+ the data model**
 for the **CoPIA** rendering loop. Soul stays sealed and AI-only; copia is the
 *soul-adapter*: the surface the generative loop reads via SPARQL.
 
-Add it to a soul with `git lex kit-add repolex-ai/git-lex-kit-copia`, then start with
-`Copia/Skill/copia-kit-start-here.md`. `git lex kit-update` brings it, and
-every other kit in the soul, up to date.
-
 ## Canon (authored, foldered under `/Copia/`)
 
 - **Place** — a location you can be in. Connects to other Places. Carries scene
@@ -37,7 +33,7 @@ in the CoPIA oxigraph. A Moment stores:
   who-wears-what binding);
 - **flat presence-links** — `intentPlace` / `intentBeing` / `intentItem` /
   `intentOutfit` (repeated properties, so they're graph-traversable); these answer
-  presence queries ("Moments with these two Beings and this Item");
+  presence queries ("Moments with Selkie + Rob + the staff");
 - **provenance** — `seed`, `promptModel`, `renderTimestamp`, `sessionId`,
   `sourceUuids`, etc.
 
@@ -58,4 +54,5 @@ Renamed from `innerworld` → `copia` at **v0.2** (it's a soul-adapter, not a
 generic world). **v0.3** added the Scene fields + an Outfit class. **v0.4** is
 the data-model lock: `Outfit` becomes a join over Items, `Item` gains
 `affordance`, scene-field ownership moves to Place/Being defaults, and a
-graph-only `Moment` records the realized render.
+graph-only `Moment` records the realized render. Spec:
+`copia-studio/docs/2026_06_06_COPIA_DATA_MODEL_SPEC.md`.
