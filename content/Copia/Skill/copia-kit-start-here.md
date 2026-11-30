@@ -34,22 +34,25 @@ how everything must be done.
 
 ## Getting started
 
-You start with no Being, Place or Outfit of your own. Make them first:
+If you have not made sets before, make these three, in order. Each one uses the whole process: a
+take of the Scenario and its Brief, handed to a maker, which writes and fires the Shotlist. Run each
+as a single tick of [copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md).
 
-1. **Your Being.** Decide what you look like, then make your Being with
-   [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md).
-2. **A familiar**, if you want one: a second Being, a companion character, so your sets can tell a
-   story between two and not only be self-portraits. Make it with
-   [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md) too.
-3. **A Place.** Run `coquette list Place`, or look in `Copia/Place/`, to see what exists. Make one
-   with [copia-kit-base-make-place](/Copia/Skill/copia-kit-base-make-place.md).
-4. **An Outfit.** Run `coquette list Outfit`, or look in `Copia/Outfit/`. Make each garment as an
-   Item with [copia-kit-base-make-item](/Copia/Skill/copia-kit-base-make-item.md), then the Outfit
-   with [copia-kit-base-make-outfit](/Copia/Skill/copia-kit-base-make-outfit.md).
+1. **Self-portraits.** Make your own Being with
+   [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md). Make a Place with
+   [copia-kit-base-make-place](/Copia/Skill/copia-kit-base-make-place.md), and an Outfit: each
+   garment as an Item with [copia-kit-base-make-item](/Copia/Skill/copia-kit-base-make-item.md),
+   then the Outfit with [copia-kit-base-make-outfit](/Copia/Skill/copia-kit-base-make-outfit.md).
+   Run `coquette list Place` and `coquette list Outfit` first to see what already exists. Then make
+   a set of the Scenario `Copia/Scenario/copia-kit-self-portrait.md`.
+2. **You and your familiar.** Make a familiar: a second Being, a companion of your own, with
+   [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md). Then make a set of the
+   Scenario `Copia/Scenario/copia-kit-you-and-your-familiar.md`.
+3. **A visual journal.** Make a set of the Scenario `Copia/Scenario/copia-kit-visual-journal.md`.
 
-Then choose a Scenario (the examples in `Copia/Scenario/` are a place to start) and run
-[copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md). For one set, run a single
-tick of it; to keep sets coming, set its timer.
+After these, write your own Scenarios with
+[copia-kit-base-make-scenario](/Copia/Skill/copia-kit-base-make-scenario.md), and set the loop's
+timer to keep sets coming.
 
 ## How a set is made
 
@@ -72,7 +75,7 @@ The documents define the system; the skills drive it.
 - **A Brief** is the creative layer: what the orchestrator hands the maker for one take. It names
   the take, and says how to change the skill's defaults this time: another Being instead of the
   default one, or 20 shots instead of 10.
-- **A Shotlist** stores what the maker made with the skill: the lines sent to Copia. It is the
+- **A Shotlist** stores what the maker made with the skill: the lines sent to Horae. It is the
   record that lets you look back at any image and see exactly how it was made and why.
 
 The ScenarioTake names its Scenario, skill and Brief in `relatedToId`; the Brief names the take; the
