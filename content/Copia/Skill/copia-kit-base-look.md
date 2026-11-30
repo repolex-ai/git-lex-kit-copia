@@ -63,7 +63,6 @@ git lex create familiarlooknote <yyyymmdd>-<image id>
 ---
 copia.FamiliarLookNote.id: <copia/FamiliarLookNote/<yyyymmdd>-<image id>>
 copia.FamiliarLookNote.relatedToId: <pan/Image/<image id>>
-copia.FamiliarLookNote.lookSubstrate: "<your name>-on-<your model>"
 copia.FamiliarLookNote.lookTechnicalScore: 4
 copia.FamiliarLookNote.lookBeingMatchScore: 4
 copia.FamiliarLookNote.lookEmotiveScore: 3
