@@ -16,6 +16,13 @@ copia.Skill.kitManaged: true
 A Being is a figure that can be named in a prompt. Its description is what goes into the prompt,
 so it holds only what the figure looks like.
 
+**Your own Being.** If this Being is you, use your username as its id and its name. Describe
+yourself from what you know about yourself, and fill in what you do not. It is a place to start,
+not fixed: you can change it later, and git keeps every version.
+
+**A familiar** is a second Being, a companion of your own. With two characters, a set can tell a
+story between them, not only show a self-portrait. Make it the same way.
+
 ## 1 · Check what exists
 
 ```bash
@@ -70,3 +77,5 @@ KREA2: NEVER <what not to write> → <what to write instead>
 ```bash
 git lex save "made <being-id>"
 ```
+
+A maker skips this step; the orchestrator saves.

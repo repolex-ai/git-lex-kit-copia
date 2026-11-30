@@ -1,5 +1,4 @@
 ---
-type: Query
 copia.Query.id: <copia/Query/copia-kit-images-waiting-in-queue>
 copia.Query.title: "What is waiting to render"
 copia.Query.description: "How many renders are queued or running on Horae, by kind (image for stills, clip for clips), and when each kind last finished one."
@@ -15,10 +14,12 @@ copia.Query.kitManaged: true
 > change it, copy it to a new name of your own.
 
 Run it as `syrinx query '<copia/Query/copia-kit-images-waiting-in-queue>'`. One row per kind of render:
-`image` for stills, `clip` for clips. `?waiting` is how many are queued or running; `?lastFinished`
-is when that kind last finished one, so a count that is not falling with an old time means the
-server has stopped. It counts only renders you sent (`origin "direct"`); items Horae makes for
-itself while it talks are not renders.
+`image` for stills, `clip` for clips. `?waiting` is how many of yours are queued or running;
+`?lastFinished` is when one of yours last finished, and is empty until one has. The queue is
+shared, so other people's renders may be ahead of yours: an old time does not mean the server has
+stopped. When `?waiting` reaches 0 your set has rendered; Pan reads each image some minutes later.
+It counts only renders you sent (`origin "direct"`); items Horae makes for itself while it talks
+are not renders.
 
 ```sparql
 PREFIX horae: <https://repolex.ai/ontology/horae/>

@@ -1,5 +1,4 @@
 ---
-type: Query
 copia.Query.id: <copia/Query/copia-kit-image-information>
 copia.Query.title: "What one image is"
 copia.Query.description: "One Pan image's short caption, long caption and the prompt that made it. Takes the image as image=pan/Image/<id>."

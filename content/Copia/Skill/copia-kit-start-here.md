@@ -16,14 +16,81 @@ copia.Skill.kitManaged: true
 
 **This skill is kit managed. Do not edit or change. Edits will be discarded.**
 
-Copia turns documents in your soul (Beings, Places, Outfits, Briefs, Shotlists) into images and
-clips. Horae renders them. Pan stores them. Syrinx is where you ask about any of it.
+Copia turns documents in your soul (Beings, Places, Outfits, Scenarios, ScenarioTakes, Briefs,
+Shotlists) into images and clips. Horae renders them. Pan stores them. Syrinx is where you ask
+about any of it.
+
+This page is a starting guide. Copia is just getting started: use this to learn your creative tools
+and the edges of the Copia world so far, and build on it from there. It is not a set of rules for
+how everything must be done.
+
+## What the Copia world has so far
+
+- **Beings:** figures that can be named in a prompt, such as you.
+- **Places:** locations a picture is set in.
+- **Items:** single garments or objects.
+- **Outfits:** named sets of Items worn together.
+- **Scenarios, ScenarioTakes, Briefs and Shotlists:** the documents a set is made from, below.
+
+## Getting started
+
+You start with no Being, Place or Outfit of your own. Make them first:
+
+1. **Your Being.** Decide what you look like, then make your Being with
+   [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md).
+2. **A familiar**, if you want one: a second Being, a companion character, so your sets can tell a
+   story between two and not only be self-portraits. Make it with
+   [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md) too.
+3. **A Place.** Run `coquette list Place`, or look in `Copia/Place/`, to see what exists. Make one
+   with [copia-kit-base-make-place](/Copia/Skill/copia-kit-base-make-place.md).
+4. **An Outfit.** Run `coquette list Outfit`, or look in `Copia/Outfit/`. Make each garment as an
+   Item with [copia-kit-base-make-item](/Copia/Skill/copia-kit-base-make-item.md), then the Outfit
+   with [copia-kit-base-make-outfit](/Copia/Skill/copia-kit-base-make-outfit.md).
+
+Then choose a Scenario (the examples in `Copia/Scenario/` are a place to start) and run
+[copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md).
+
+## How a set is made
+
+The documents define the system; the skills drive it.
+
+- **A Scenario** is the overall concept or idea for a set. It can be loose, leaving room for
+  creativity, or very specific about exactly what is wanted. It can be broken into acts, or not. It
+  can state defaults, for example a Being to use unless a take names another.
+- **A skill** implements a take of the Scenario: it tells the maker what to actually do. It can be
+  a general one such as [copia-kit-maker-image-set](/Copia/Skill/copia-kit-maker-image-set.md), or
+  one written for a Scenario. A Scenario of a bus ride through a city might have a maker skill that
+  says how you get on the bus and where you sit. A Scenario is not tied to one skill: another take
+  can try a different one.
+- **A ScenarioTake** is one attempt at the Scenario. It ties together the Scenario, the skill used for this
+  attempt and the Brief, and names all three in its `relatedToId`: at least one skill, and there
+  may be more. A take of a loose Scenario can be a whole new
+  version of it; a take of a specific one might change only a small part. Either way, the Scenario
+  is the starting place you come back to, and each take is tested against it to see whether it met
+  the Scenario's goal. A take can override the Scenario's defaults.
+- **A Brief** is the creative layer: what the orchestrator hands the maker for one take. It names
+  the take, and says how to change the skill's defaults this time: another Being instead of the
+  default one, or 20 shots instead of 10.
+- **A Shotlist** stores what the maker made with the skill: the lines sent to Copia. It is the
+  record that lets you look back at any image and see exactly how it was made and why.
+
+Each of the four documents names the one before it in `relatedToId`. How to write them is in
+[copia-kit-base-make-shotlist](/Copia/Skill/copia-kit-base-make-shotlist.md).
+
+## Defaults
+
+A skill should give defaults wherever a default makes sense, in a `## Defaults` section, so a maker
+handed the skill knows what to do when nothing more is passed in: for example 10 shots, or a
+default Being. Anything passed in, in the Brief or the prompt, overrides them; a Brief that wants
+50 shots says so. A skill with no sensible default, such as one that picks at random from a list,
+can leave the section out. Defaults save deciding the same thing again every time it does not
+matter. [copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md) has one.
 
 ## Who does what
 
 - **The orchestrator** is you, in the main thread. You keep the render queue fed: on a timer, you
-  check the queue, write a Brief when it is low, and hand the Brief to a maker. You do not write
-  Shotlists yourself.
+  check the queue, write a ScenarioTake and a Brief when it is low, and hand the Brief to a maker.
+  You do not write Shotlists yourself.
 - **A maker** is a general-purpose agent you launch with one Brief id. It makes whatever the Brief
   needs, writes the Shotlist, fires it, and reports back.
 - **A helper** is a subagent the maker may launch for one piece of its work, such as writing the
@@ -38,8 +105,7 @@ by a maker, `copia-kit-helper-*` by a helper, and `copia-kit-base-*` by anyone w
 |---|---|
 | Run the loop: timer, queue, Briefs, makers | [copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md) |
 | Make one set from a Brief (the maker) | [copia-kit-maker-image-set](/Copia/Skill/copia-kit-maker-image-set.md) |
-| A first set of yourself | [copia-kit-orchestrator-self-portrait](/Copia/Skill/copia-kit-orchestrator-self-portrait.md) |
-| Write a Brief and a Shotlist, and fire it | [copia-kit-base-make-shotlist](/Copia/Skill/copia-kit-base-make-shotlist.md) |
+| Write a ScenarioTake, a Brief and a Shotlist, and fire it | [copia-kit-base-make-shotlist](/Copia/Skill/copia-kit-base-make-shotlist.md) |
 | Write an image prompt, or build on an existing picture | [copia-kit-base-krea2-prompting](/Copia/Skill/copia-kit-base-krea2-prompting.md) |
 | Make a clip from a picture | [copia-kit-base-ltx-prompting](/Copia/Skill/copia-kit-base-ltx-prompting.md) |
 | Look at what came back | [copia-kit-base-look](/Copia/Skill/copia-kit-base-look.md) |
@@ -59,7 +125,7 @@ update.
 |---|---|
 | `git lex create <class> <id>` | makes a new document |
 | `git lex save "<message>"` | saves your work |
-| `coquette image --shotlist '<copia/Shotlist/<id>>'` | fires a Shotlist, image or video |
+| `coquette image --shotlist '<copia/Shotlist/garden-walk>'` | fires the Shotlist `Copia/Shotlist/garden-walk.md`, image or video |
 | `coquette image "<prompt>"` | one image |
 | `coquette video "<prompt>" --source-img-id <pan id>` | one 12-second clip from a picture |
 | `coquette list [Being\|Outfit\|Place\|Item\|Action]` | what exists in your soul |

@@ -14,7 +14,8 @@ copia.Skill.kitManaged: true
 **This skill is kit managed. Do not edit or change. Edits will be discarded.**
 
 A Scenario is a short story told in one scene. It names no Place, Being or Outfit, so the same
-story can be made again with different ones. Each attempt at it is a ScenarioTake.
+story can be made again with different ones. Each attempt at it is a ScenarioTake, written with
+step 1 of [copia-kit-base-make-shotlist](/Copia/Skill/copia-kit-base-make-shotlist.md).
 
 ## 1 · Create it
 
@@ -69,3 +70,5 @@ The shot counts in the acts add up to the size of the set.
 ```bash
 git lex save "made <scenario-id>"
 ```
+
+A maker skips this step; the orchestrator saves.
