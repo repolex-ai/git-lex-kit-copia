@@ -1,7 +1,7 @@
 ---
 copia.Query.id: <copia/Query/copia-kit-images-waiting-in-queue>
 copia.Query.title: "What is waiting to render"
-copia.Query.description: "How many renders are queued or running on Horae, by kind (image for stills, clip for clips), and when each kind last finished one."
+copia.Query.description: "How many renders are queued or running on Horae, by kind (image for stills), and when each kind last finished one."
 copia.Query.cue:
   - "Deciding whether the render queue needs more work"
 copia.Query.service: "horae"
@@ -14,7 +14,7 @@ copia.Query.kitManaged: true
 > change it, copy it to a new name of your own.
 
 Run it as `syrinx query '<copia/Query/copia-kit-images-waiting-in-queue>'`. One row per kind of render:
-`image` for stills, `clip` for clips. `?waiting` is how many of yours are queued or running;
+`image` is stills. `?waiting` is how many of yours are queued or running;
 `?lastFinished` is when one of yours last finished, and is empty until one has. The queue is
 shared, so other people's renders may be ahead of yours: an old time does not mean the server has
 stopped. When `?waiting` reaches 0 your set has rendered; Pan reads each image some minutes later.

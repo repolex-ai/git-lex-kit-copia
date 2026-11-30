@@ -1,12 +1,12 @@
 ---
 copia.Skill.id: <copia/Skill/copia-kit-base-make-shotlist>
 copia.Skill.title: "Make a Shotlist"
-copia.Skill.description: "How to write a ScenarioTake, a Brief and a Shotlist, image or video, and fire it with coquette."
+copia.Skill.description: "How to write a ScenarioTake, a Brief and a Shotlist, and fire it with coquette."
 copia.Skill.invocability: "both"
 copia.Skill.allowedTools: "Read Write Edit Bash Glob Grep"
 copia.Skill.cue:
   - "Writing a Shotlist"
-  - "Firing a set of images or clips"
+  - "Firing a set of images"
 copia.Skill.kitManaged: true
 ---
 
@@ -16,8 +16,8 @@ copia.Skill.kitManaged: true
 
 A Shotlist is the list of prompts for one set, one shot per line.
 
-Every set comes from a Scenario, through a ScenarioTake, a Brief and a Shotlist. Each one names the
-one before it in `relatedToId`:
+Every set comes from a Scenario, through a ScenarioTake, a Brief and a Shotlist. What each one
+names in `relatedToId`:
 
 | document | its `relatedToId` names |
 |---|---|
@@ -101,8 +101,7 @@ unless the Brief says the camera moves.
 
 ## 4 · Write the prompts
 
-Image prompts follow [copia-kit-base-krea2-prompting](/Copia/Skill/copia-kit-base-krea2-prompting.md);
-clip prompts follow [copia-kit-base-ltx-prompting](/Copia/Skill/copia-kit-base-ltx-prompting.md).
+Prompts follow [copia-kit-base-krea2-prompting](/Copia/Skill/copia-kit-base-krea2-prompting.md).
 
 ## 5 · Create the Shotlist
 
@@ -134,10 +133,6 @@ Each line is one of two forms:
   Settings are optional: `denoising_strength` (0 to 1, lower keeps more of the picture; the server
   default is 0.75), `seed`, `subseed`, `subseed_strength`, `batch_size` (1 to 4).
 
-**A video list** sets `copia.Shotlist.shotlistMedium: video`. Every line uses the second form and
-makes one 12-second clip from its picture; the only setting is `seed`. An Action is optional: put
-`<copia/Action/<id>>` before the colon, and name it in `relatedToId` too.
-
 Under `## Notes`, anything about this firing: what departed from the Brief, and why.
 
 ## 6 · Read it back
@@ -153,7 +148,7 @@ From the repo root, do a dry run first and check that it shows the number of lin
 coquette image -n --shotlist '<copia/Shotlist/<shotlist-id>>' --aspect portrait
 ```
 
-Then the same command without `-n`. The same command fires a video list.
+Then the same command without `-n`.
 
 - The pictures join a set named after the Shotlist. Add `--set-id <name>`, once or more, to put
   them in other sets too.

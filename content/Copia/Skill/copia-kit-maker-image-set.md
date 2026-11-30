@@ -51,8 +51,7 @@ with
 ## 3 · Write and fire the Shotlist
 
 Follow [copia-kit-base-make-shotlist](/Copia/Skill/copia-kit-base-make-shotlist.md), steps 3 to 7, with
-each prompt written by [copia-kit-base-krea2-prompting](/Copia/Skill/copia-kit-base-krea2-prompting.md)
-(or [copia-kit-base-ltx-prompting](/Copia/Skill/copia-kit-base-ltx-prompting.md) for a video list). Its
+each prompt written by [copia-kit-base-krea2-prompting](/Copia/Skill/copia-kit-base-krea2-prompting.md). Its
 `relatedToId` names the Brief. Write the Shotlist with your file-writing tool, not a script.
 
 ## 4 · Report

@@ -3,7 +3,7 @@ copia.Query.id: <copia/Query/copia-kit-images-in-set>
 copia.Query.title: "The images in a set"
 copia.Query.description: "Every image in one Pan image set, with its rating and short caption where it has them. Takes the set as set=pan/ImageSet/<set-id>."
 copia.Query.cue:
-  - "Finding the images in a set, to look at them or make clips from them"
+  - "Finding the images in a set, to look at them"
 copia.Query.service: "pan"
 copia.Query.parameter:
   - "set:iri"

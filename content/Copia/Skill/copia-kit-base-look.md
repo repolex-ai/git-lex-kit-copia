@@ -36,7 +36,7 @@ Its caption and the prompt that made it:
 syrinx query '<copia/Query/copia-kit-image-information>' image=pan/Image/<id>
 ```
 
-To make anything from an image (a clip, a new picture built on it), pass its Pan id. Horae fetches
+To build a new picture on an image, pass its Pan id. Horae fetches
 the picture from Pan itself.
 
 ## 3 · Score

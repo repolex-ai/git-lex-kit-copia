@@ -5,7 +5,7 @@ copia.Skill.description: "The orchestration loop, run in the main thread: a time
 copia.Skill.invocability: "both"
 copia.Skill.allowedTools: "Read Write Edit Bash Glob Grep Agent"
 copia.Skill.cue:
-  - "Starting a continuous flow of images or clips"
+  - "Starting a continuous flow of images"
   - "A timer tick has fired"
 copia.Skill.relatedToId:
   - <copia/Query/copia-kit-images-waiting-in-queue>
@@ -29,7 +29,7 @@ rendering.
 - **Set size:** 10 shots. Keep the floor below the set size, so a set you have just fired does not
   read as a low queue on the next tick.
 - **Timer:** every 30 minutes.
-- **Render rate:** about 35 seconds per still and about 3 minutes per 12-second clip, measured
+- **Render rate:** about 35 seconds per still, measured
   2026-11-25. Waiting in the queue comes on top: every soul shares it, in priority order.
 
 ## Session start
@@ -49,7 +49,7 @@ rendering.
    syrinx query '<copia/Query/copia-kit-images-waiting-in-queue>'
    ```
 
-   `?process` is `image` for stills and `clip` for clips. Count the kind this flow makes.
+   Count the row where `?process` is `image`.
    `?lastFinished` is when one of your own renders last finished; it is empty until one has. The
    queue is shared, so an old time does not mean the server has stopped.
    syrinx may also print `caller unidentified; squaddie <name> of <squad>`: that is normal.

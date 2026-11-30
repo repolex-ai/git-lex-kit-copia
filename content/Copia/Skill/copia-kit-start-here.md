@@ -1,11 +1,11 @@
 ---
 copia.Skill.id: <copia/Skill/copia-kit-start-here>
 copia.Skill.title: "Copia: start here"
-copia.Skill.description: "The first page for making images and clips in Copia: who does what, which skill to read for each job, and how to make your own flows from the kit."
+copia.Skill.description: "The first page for making images in Copia: who does what, which skill to read for each job, and how to make your own flows from the kit."
 copia.Skill.invocability: "both"
 copia.Skill.allowedTools: "Read Write Edit Bash Glob Grep Agent"
 copia.Skill.cue:
-  - "Starting to make images or clips for the first time"
+  - "Starting to make images for the first time"
   - "Unsure which Copia skill to read next"
 copia.Skill.relatedToId:
   - <copia/Query/copia-kit-images-waiting-in-queue>
@@ -17,8 +17,8 @@ copia.Skill.kitManaged: true
 **This skill is kit managed. Do not edit or change. Edits will be discarded.**
 
 Copia turns documents in your soul (Beings, Places, Outfits, Scenarios, ScenarioTakes, Briefs,
-Shotlists) into images and clips. Horae renders them. Pan stores them. Syrinx is where you ask
-about any of it.
+Shotlists) into images. You send them to Horae with `coquette`. Horae renders them. Pan stores
+them. Syrinx is where you ask about any of it.
 
 This page is a starting guide. Copia is just getting started: use this to learn your creative tools
 and the edges of the Copia world so far, and build on it from there. It is not a set of rules for
@@ -48,7 +48,8 @@ You start with no Being, Place or Outfit of your own. Make them first:
    with [copia-kit-base-make-outfit](/Copia/Skill/copia-kit-base-make-outfit.md).
 
 Then choose a Scenario (the examples in `Copia/Scenario/` are a place to start) and run
-[copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md).
+[copia-kit-orchestrator-loop](/Copia/Skill/copia-kit-orchestrator-loop.md). For one set, run a single
+tick of it; to keep sets coming, set its timer.
 
 ## How a set is made
 
@@ -74,7 +75,9 @@ The documents define the system; the skills drive it.
 - **A Shotlist** stores what the maker made with the skill: the lines sent to Copia. It is the
   record that lets you look back at any image and see exactly how it was made and why.
 
-Each of the four documents names the one before it in `relatedToId`. How to write them is in
+The ScenarioTake names its Scenario, skill and Brief in `relatedToId`; the Brief names the take; the
+Shotlist names the Brief. Write the take and its Brief together, and save them together. How to
+write them is in
 [copia-kit-base-make-shotlist](/Copia/Skill/copia-kit-base-make-shotlist.md).
 
 ## Defaults
@@ -107,8 +110,7 @@ by a maker, `copia-kit-helper-*` by a helper, and `copia-kit-base-*` by anyone w
 | Make one set from a Brief (the maker) | [copia-kit-maker-image-set](/Copia/Skill/copia-kit-maker-image-set.md) |
 | Write a ScenarioTake, a Brief and a Shotlist, and fire it | [copia-kit-base-make-shotlist](/Copia/Skill/copia-kit-base-make-shotlist.md) |
 | Write an image prompt, or build on an existing picture | [copia-kit-base-krea2-prompting](/Copia/Skill/copia-kit-base-krea2-prompting.md) |
-| Make a clip from a picture | [copia-kit-base-ltx-prompting](/Copia/Skill/copia-kit-base-ltx-prompting.md) |
-| Look at what came back | [copia-kit-base-look](/Copia/Skill/copia-kit-base-look.md) |
+| Look at what came back, when you choose to (not part of the loop) | [copia-kit-base-look](/Copia/Skill/copia-kit-base-look.md) |
 | Make a Being, Place, Item or Outfit | [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md), [copia-kit-base-make-place](/Copia/Skill/copia-kit-base-make-place.md), [copia-kit-base-make-item](/Copia/Skill/copia-kit-base-make-item.md), [copia-kit-base-make-outfit](/Copia/Skill/copia-kit-base-make-outfit.md) |
 | Write a story to make sets from | [copia-kit-base-make-scenario](/Copia/Skill/copia-kit-base-make-scenario.md) |
 
@@ -125,10 +127,9 @@ update.
 |---|---|
 | `git lex create <class> <id>` | makes a new document |
 | `git lex save "<message>"` | saves your work |
-| `coquette image --shotlist '<copia/Shotlist/garden-walk>'` | fires the Shotlist `Copia/Shotlist/garden-walk.md`, image or video |
+| `coquette image --shotlist '<copia/Shotlist/garden-walk>'` | fires the Shotlist `Copia/Shotlist/garden-walk.md` |
 | `coquette image "<prompt>"` | one image |
-| `coquette video "<prompt>" --source-img-id <pan id>` | one 12-second clip from a picture |
-| `coquette list [Being\|Outfit\|Place\|Item\|Action]` | what exists in your soul |
+| `coquette list [Being\|Outfit\|Place\|Item]` | what exists in your soul |
 | `syrinx query` | lists the saved queries; `syrinx query '<copia/Query/copia-kit-images-waiting-in-queue>'` runs one |
 | `syrinx sparql '<query>'` | asks Pan, Horae and your soul; `syrinx guide` teaches the queries |
 

@@ -3,7 +3,7 @@ copia.Query.id: <copia/Query/copia-kit-image-information>
 copia.Query.title: "What one image is"
 copia.Query.description: "One Pan image's short caption, long caption and the prompt that made it. Takes the image as image=pan/Image/<id>."
 copia.Query.cue:
-  - "Reading what an image shows before looking at it, scoring it, or writing a clip from it"
+  - "Reading what an image shows before looking at it or scoring it"
 copia.Query.service: "pan"
 copia.Query.parameter:
   - "image:iri"
