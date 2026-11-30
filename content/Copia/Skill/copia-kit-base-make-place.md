@@ -33,7 +33,7 @@ git lex create place <place-id>
 |---|---|
 | `copia.Place.id` | `<copia/Place/<place-id>>` |
 | `copia.Place.placeId` | `"<place-id>"` |
-| `copia.Place.placeName` | the name written in prompts, in capitals |
+| `copia.Place.placeName` | the name |
 | `copia.Place.placeDescription` | where it is, what is in it, and the light |
 | `copia.Place.cue` | optional: what happens here |
 | `copia.Place.renderRule` | optional: a correction for prompts that name this Place |

@@ -43,14 +43,14 @@ This makes `Copia/Being/<being-id>.md`. Use lowercase letters and dashes for the
 |---|---|
 | `copia.Being.id` | `<copia/Being/<being-id>>` |
 | `copia.Being.beingId` | `"<being-id>"` |
-| `copia.Being.beingName` | the name written in prompts, in capitals, for example `"MARA"` |
+| `copia.Being.beingName` | the name, for example `"Mara"` |
 | `copia.Being.beingDescription` | what the figure looks like |
 | `copia.Being.cue` | optional: when to use this Being |
 | `copia.Being.renderRule` | optional: a correction for prompts that name this Being |
 
 ## 4 · Write the description
 
-Start with the name and what the figure is: `MARA is a woman`. Then add only the features that
+Start with the name and what the figure is: `Mara is a woman`. Then add only the features that
 identify the figure: build, skin, face, eyes, hair, markings.
 
 - Keep it to about 30 to 50 words.
@@ -61,7 +61,7 @@ identify the figure: build, skin, face, eyes, hair, markings.
 Example:
 
 ```yaml
-copia.Being.beingDescription: "MARA is a woman, slender, with an oval face, brown skin, dark brown eyes and short black curly hair, a small scar through her left eyebrow."
+copia.Being.beingDescription: "Mara is a woman, slender, with an oval face, brown skin, dark brown eyes and short black curly hair, a small scar through her left eyebrow."
 ```
 
 ## 5 · renderRule
