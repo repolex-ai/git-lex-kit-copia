@@ -12,7 +12,7 @@
 <https://repolex.ai/ontology/copia> a owl:Ontology ;
     rdfs:label "Copia Kit Ontology" ;
     rdfs:comment "The agent's curated outward face + the CoPIA render data model. Soul-adapter. Optional add-on for soul." ;
-    owl:versionInfo "0.49.0" ;
+    owl:versionInfo "0.50.0" ;
     owl:imports <https://repolex.ai/ontology/soul/> .
 
 copia:AffordanceValue a rdfs:Datatype ;
@@ -1078,3 +1078,10 @@ copia:Skill a owl:Class ;
     git-lex:authoringGuidance "State when to activate this CoPIA skill and what inputs or steps it runs; reference companion scripts/ or references/ paths when used." ;
     rdfs:label "Skill" ;
     rdfs:comment "A CoPIA-specific executable skill in Copia/Skill/<id>.md for shared visual creation workflows." .
+
+copia:Note a owl:Class ;
+    rdfs:subClassOf git-lex:Note , git-lex:Thing ;
+    git-lex:foldered true ;
+    git-lex:authoringGuidance "Write freeform notes, architecture pages, or creative observations for Copia; link related Beings, Places, Outfits, Scenarios, Takes, or Pan Images in relatedToId or as root-relative markdown links in the body." ;
+    rdfs:label "Note" ;
+    rdfs:comment "A structured note in Copia/Note/<id>.md — kit-delivered reference pages or an author's own notes kept alongside their visual work." .
