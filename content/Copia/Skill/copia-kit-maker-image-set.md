@@ -38,12 +38,11 @@ fired without the whole chain
 
 ## 2 · Gather the objects
 
-Read the Being's `beingDescription` and `renderRule` lines, the Place's `placeDescription` and the
-Outfit's `outfitDescription`, for the ones the Brief names. If one exists but a field the prompts
-need is empty, fill it and list it in your report. If the Brief asks for a new one, or names one
-that does not exist (no file `Copia/Being/<id>.md`, `Copia/Place/<id>.md` or
-`Copia/Outfit/<id>.md`), make it, and add it to the `relatedToId` of the take and the Brief. Make it
-with
+Read the Being's `beingDescription` and its `renderRule` lines, if it has any, the Place's
+`placeDescription` and the Outfit's `outfitDescription`, for the ones the Brief names. If the Brief
+asks for a new one, or names one that does not exist (no file `Copia/Being/<id>.md`,
+`Copia/Place/<id>.md` or `Copia/Outfit/<id>.md`), make it, and add it to the `relatedToId` of the
+take and the Brief. Make it with
 [copia-kit-base-make-being](/Copia/Skill/copia-kit-base-make-being.md),
 [copia-kit-base-make-place](/Copia/Skill/copia-kit-base-make-place.md) or
 [copia-kit-base-make-outfit](/Copia/Skill/copia-kit-base-make-outfit.md).
