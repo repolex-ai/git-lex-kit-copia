@@ -21,7 +21,7 @@ One row. The short caption is a sentence; the long caption describes the whole f
 what was sent to make it. A column is empty when Pan has not written it yet.
 
 ```sparql
-PREFIX pan: <https://repolex.ai/ontology/pan/>
+PREFIX pan: <https://subtexture.org/ontology/pan/>
 SELECT ?shortCaption ?longCaption ?prompt
 WHERE {
   OPTIONAL { ?image pan:shortCaption ?shortCaption }
