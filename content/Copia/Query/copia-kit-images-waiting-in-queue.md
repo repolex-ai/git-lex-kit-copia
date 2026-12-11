@@ -22,7 +22,7 @@ It counts only renders you sent (`origin "direct"`); items Horae makes for itsel
 are not renders.
 
 ```sparql
-PREFIX horae: <https://repolex.ai/ontology/horae/>
+PREFIX horae: <https://subtexture.org/ontology/horae/>
 SELECT ?process (SUM(?open) AS ?waiting) (MAX(?done) AS ?lastFinished)
 WHERE {
   ?item a horae:QueueItem ;

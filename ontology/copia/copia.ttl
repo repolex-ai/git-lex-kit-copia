@@ -1,19 +1,19 @@
-@prefix git-lex: <https://repolex.ai/ontology/git-lex/> .
-@prefix subtexture: <https://repolex.ai/ontology/subtexture/> .
-@prefix soul:  <https://repolex.ai/ontology/soul/> .
-@prefix copia: <https://repolex.ai/ontology/copia/> .
-@prefix pan:   <https://repolex.ai/ontology/pan/> .
+@prefix git-lex: <https://subtexture.org/ontology/git-lex/> .
+@prefix subtexture: <https://subtexture.org/ontology/subtexture/> .
+@prefix soul:  <https://subtexture.org/ontology/soul/> .
+@prefix copia: <https://subtexture.org/ontology/copia/> .
+@prefix pan:   <https://subtexture.org/ontology/pan/> .
 @prefix owl:   <http://www.w3.org/2002/07/owl#> .
 @prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
-<https://repolex.ai/ontology/copia> a owl:Ontology ;
+<https://subtexture.org/ontology/copia> a owl:Ontology ;
     rdfs:label "Copia Kit Ontology" ;
     rdfs:comment "The agent's curated outward face + the CoPIA render data model. Soul-adapter. Optional add-on for soul." ;
     owl:versionInfo "0.50.1" ;
-    owl:imports <https://repolex.ai/ontology/soul/> .
+    owl:imports <https://subtexture.org/ontology/soul/> .
 
 copia:AffordanceValue a rdfs:Datatype ;
     owl:oneOf ("wearable" "holdable" "prop") .

@@ -20,7 +20,7 @@ Run it with the set's Pan id:
 One row per image, in order of id. An image not yet rated or captioned has those columns empty.
 
 ```sparql
-PREFIX pan: <https://repolex.ai/ontology/pan/>
+PREFIX pan: <https://subtexture.org/ontology/pan/>
 SELECT ?image ?rating ?caption
 WHERE {
   ?image a pan:Image ;
