@@ -1,36 +1,41 @@
 #!/usr/bin/env python3
 """PreInvocation-copia-share.py — Antigravity hook for dropped/pasted image ingest.
 
-When human drops or pastes an image into the chat, this hook extracts the image
-data and enqueues it to Pylai/Door (:1217) as origin="agy-share", mode="see_only".
+When a person drops or pastes an image into the chat, this hook reads the image
+and enqueues it to horaed (:1220) as origin="agy-share", mode="see_only", the
+same door and soul routing as the .claude share hook.
 """
 import base64
 import json
 import os
 import re
-import subprocess
 import sys
 import urllib.request
 import urllib.error
 from datetime import datetime, timezone
 from pathlib import Path
 
-POOL_SERVE_URL = os.environ.get("POOL_SERVE_URL", "http://127.0.0.1:1217")
+POOL_SERVE_URL = os.environ.get("POOL_SERVE_URL", "http://127.0.0.1:1220")
 
 def _soul_id(project_dir: Path) -> str | None:
+    """The soul's store as horaed names it, "{org}/{store}": the squad and
+    username in .lex/repo.yml. POOL_SOUL_ID overrides. None when either is
+    missing: then there is no queue to address."""
     override = os.environ.get("POOL_SOUL_ID")
     if override:
         return override
+    found = {}
     try:
-        out = subprocess.run(
-            ["git", "rev-list", "--max-parents=0", "HEAD"],
-            cwd=str(project_dir), capture_output=True, text=True, timeout=2
-        )
-        if out.returncode == 0 and out.stdout.strip():
-            return out.stdout.strip().splitlines()[-1].strip()
-    except Exception:
-        pass
-    return None
+        with open(project_dir / ".lex" / "repo.yml") as f:
+            for line in f:
+                key, sep, value = line.partition(":")
+                if sep and key in ("squad", "username") and key not in found:
+                    found[key] = value.strip().strip("\"'")
+    except OSError:
+        return None
+    if not (found.get("squad") and found.get("username")):
+        return None
+    return f"{found['squad']}/{found['username']}"
 
 def main():
     try:
@@ -114,9 +119,10 @@ def main():
                         "shared-at": shared_at,
                     }
                     req = urllib.request.Request(
-                        f"{POOL_SERVE_URL}/enqueue",
+                        f"{POOL_SERVE_URL.rstrip('/')}/horae/{soul}/enqueue",
                         data=json.dumps(body).encode("utf-8"),
-                        headers={"Content-Type": "application/json", "X-Pool-Soul": soul}
+                        method="POST",
+                        headers={"Content-Type": "application/json"}
                     )
                     urllib.request.urlopen(req, timeout=3.0)
                 except Exception:

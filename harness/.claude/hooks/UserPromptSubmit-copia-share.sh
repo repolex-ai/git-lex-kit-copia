@@ -3,12 +3,10 @@
 #
 # Naming: <Event>-<kit>-<purpose>.sh (kit-authoring §3.2). The logic lives in the
 # sibling UserPromptSubmit-copia-share.py (same stem, .py — hook-authoring's helper
-# convention): STDLIB-ONLY python3, no copia checkout, no venv. v1 of this hook
-# (kit-pool's UserPromptSubmit-pool-share.sh, retired) cd'd into a copia repo that
-# moved out from under it and failed silently for weeks — this shape can't rot that
-# way. The helper reads the transcript for base64 image turns and POSTs each to
-# Pylai, Horae's door (:1217), as origin='claude-code-share', mode='see_only'; the eye does
-# the rest. Which soul's queue: derived from the repo's genesis sha (env
+# convention): STDLIB-ONLY python3, no copia checkout, no venv, so a moved checkout
+# can't break it. The helper reads the transcript for base64 image turns and POSTs
+# each to horaed's door (:1220) as origin='claude-code-share', mode='see_only'; the
+# eye does the rest. Which soul's queue: squad and username from .lex/repo.yml (env
 # POOL_SOUL_ID / POOL_SERVE_URL override).
 #
 # STDOUT DISCIPLINE: on UserPromptSubmit, hook stdout is injected into the model's

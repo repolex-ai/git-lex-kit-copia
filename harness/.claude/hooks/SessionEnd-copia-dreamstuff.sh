@@ -4,9 +4,11 @@
 # save into Copia/Dream/) so the NEXT wake has a fresh dream to deliver
 # (SessionStart-copia-dreammuse.sh is the delivery half).
 #
+# OPT-IN: it does nothing unless COPIA_DREAMMUSE_DIR names a folder holding an
+# executable dreamcatcher.sh (the dream pipeline lives outside this kit).
+#
 # ONCE PER DAY: sessions end many times a day; dreams are nightly. The first
-# session-end of a (UTC) day dreams; the rest are instant no-ops. (The old
-# wiring rode PreCompact with no guard and dreamed 4x/day — see the Jul-3 logs.)
+# session-end of a (UTC) day dreams; the rest are instant no-ops.
 #
 # DETACHED, NOT nohup-opaque: the catcher runs orphaned so session teardown
 # can't kill it, but leaves a pidfile (dreammuse/dreamcatcher.pid — is it
@@ -51,13 +53,8 @@ REPO="${CLAUDE_PROJECT_DIR:-$PWD}"
 DREAM_DIR="$REPO/Copia/Dream"
 [ -d "$DREAM_DIR" ] || exit 0
 
-# v0: the dream pipeline is lUX-specific end to end (synthesize_v0 writes lUX's
-# Copia/Dream from lUX's journal + the shared corpus). The kit ships to every
-# soul, so guard to the soul the pipeline actually serves — lift this when the
-# muse learns to dream for other souls.
-[ "$REPO" -ef "/Users/rob/repos/7R1PL3F0RC3/lUX" ] || exit 0
-
-DREAMMUSE_DIR="/Users/rob/repos/repolex-ai/copia/dreammuse"
+DREAMMUSE_DIR="${COPIA_DREAMMUSE_DIR:-}"
+[ -n "$DREAMMUSE_DIR" ] || exit 0
 CATCHER="$DREAMMUSE_DIR/dreamcatcher.sh"
 [ -x "$CATCHER" ] || exit 0
 
