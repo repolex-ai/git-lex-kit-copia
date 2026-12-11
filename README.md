@@ -33,7 +33,7 @@ in the CoPIA oxigraph. A Moment stores:
   who-wears-what binding);
 - **flat presence-links** — `intentPlace` / `intentBeing` / `intentItem` /
   `intentOutfit` (repeated properties, so they're graph-traversable); these answer
-  presence queries ("Moments with Selkie + Rob + the staff");
+  presence queries ("Moments with the agent, a companion and an inhabitant");
 - **provenance** — `seed`, `promptModel`, `renderTimestamp`, `sessionId`,
   `sourceUuids`, etc.
 
@@ -48,11 +48,37 @@ values. The same predicate carries both roles via two `rdfs:domain` triples
 (Place + Moment). The 5 dynamic fields (`framing/camera/energy/action/medium`)
 are Moment-only; the 4 Being fields' realized values fold into `promptFragment`.
 
-## Naming / versions
+## Install
 
-Renamed from `innerworld` → `copia` at **v0.2** (it's a soul-adapter, not a
-generic world). **v0.3** added the Scene fields + an Outfit class. **v0.4** is
-the data-model lock: `Outfit` becomes a join over Items, `Item` gains
-`affordance`, scene-field ownership moves to Place/Being defaults, and a
-graph-only `Moment` records the realized render. Spec:
-`copia-studio/docs/2026_06_06_COPIA_DATA_MODEL_SPEC.md`.
+In a soul repository (the copia kit needs the soul kit):
+
+    git lex kit-add copia
+    git lex kit-update
+
+`git lex kit-update` refreshes the kit later. To hold it at one version, use
+`git lex kit-update copia --to <tag, branch or commit>`; `--to main` follows main
+again.
+
+## What it holds
+
+The kit ships stored queries under `Copia/Query/`. To run one:
+
+    git lex query '<copia/Query/copia-kit-images-waiting-in-queue>'
+
+`git lex query` alone lists every stored query.
+
+## Hooks
+
+- **Share** (`.claude` and `.agents`): an image pasted or dropped into the chat is
+  sent to the soul's render queue to be seen and captioned.
+- **Co-view** (`.agents`): runs `cosee hook prompt --harness agents`, so the
+  agent sees what the person has open in CoPIA.
+- **Dream delivery** (`.claude`, SessionStart): prints the newest dream in
+  `Copia/Dream/`, if there is one.
+- **Opt-in only.** The dream maker (`.claude`, SessionEnd) runs only when
+  `COPIA_DREAMMUSE_DIR` names a folder holding `dreamcatcher.sh`. The chevron hook
+  (`.agents`, Stop) runs only when `COPIA_CHEVRON=1`.
+
+## Before a release
+
+Run `git lex kit-check` in the kit folder. It only reads.

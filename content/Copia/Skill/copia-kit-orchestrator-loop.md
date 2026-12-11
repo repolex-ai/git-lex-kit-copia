@@ -29,8 +29,7 @@ rendering.
 - **Set size:** 10 shots. Keep the floor below the set size, so a set you have just fired does not
   read as a low queue on the next tick.
 - **Timer:** every 30 minutes.
-- **Render rate:** about 35 seconds per still, measured
-  2026-11-25. Waiting in the queue comes on top: every soul shares it, in priority order.
+- **Render rate:** about 35 seconds per still. Waiting in the queue comes on top: every soul shares it, in priority order.
 
 ## Session start
 

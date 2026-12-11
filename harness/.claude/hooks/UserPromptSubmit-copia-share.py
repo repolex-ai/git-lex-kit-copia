@@ -2,13 +2,11 @@
 
 Sibling helper to UserPromptSubmit-copia-share.sh (git-lex hook-authoring:
 same stem, .py extension; the .sh is the hook, this is its logic). STDLIB
-ONLY, on purpose: v1 of this hook died of a moved checkout — its .sh cd'd
-into a copia repo that no longer held the code, and every paste failed
-silently for weeks. This version depends on nothing but python3 and the Door.
+ONLY, on purpose: a hook that cd's into a checkout breaks silently when the
+checkout moves. This one depends on nothing but python3 and the door.
 
 What it does: when a human pastes or drops an image into a Claude Code
-session, enqueue it through Pylai — Horae's door, :1217, which took over
-enqueue from Pool's Door on 2026-08-28 — as origin='claude-code-share',
+session, enqueue it through horaed's door (:1220) as origin='claude-code-share',
 mode='see_only' — the eye SEEs it, captions it, homes it as a Moment. The
 wire shape mirrors copia.lib.poolqueue.producers.claude_code_share() exactly;
 the Door is the validating authority (no client-side SHACL here, by design —
@@ -22,12 +20,11 @@ path — pasted images are base64-embedded inline in the transcript JSONL. The
 hook payload's transcript_path is the only durable handle, so we read the
 record, not the location.
 
-Soul routing: the queue is per-soul, keyed by the soul repo's genesis sha
-(verified: lUX's genesis == the poolqueue client's soul id). We derive it
-from the project dir git history — the hook is soul-portable with zero
-config. POOL_SOUL_ID / POOL_SERVE_URL env override both ends.
+Soul routing: the queue is per-soul, addressed as "{squad}/{username}" from
+the soul repo's .lex/repo.yml, so the hook needs no config. POOL_SOUL_ID /
+POOL_SERVE_URL env override both ends.
 
-Battle-tested logic carried from v1 (Day 62), verbatim in spirit:
+How it finds the image:
   - match the image-bearing turn by IDENTITY, not position (tool_results are
     recorded as type:"user" lines; a later text prompt can land after the
     image turn)
@@ -53,10 +50,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-# Pylai, Horae's enqueue door (took over from Pool's :8424 on 2026-08-28).
-# The env var keeps its historical name so existing overrides keep working.
-# horaed, the Rust Horae (goodlux, 2026-11-21: the old Python Horae is retired).
-# Same Pylai body, at /horae/{org}/{store}/enqueue.
+# horaed's enqueue door, at /horae/{org}/{store}/enqueue. The env var keeps its
+# older name so existing overrides keep working.
 POOL_SERVE_URL = os.environ.get("POOL_SERVE_URL", "http://127.0.0.1:1220")
 
 

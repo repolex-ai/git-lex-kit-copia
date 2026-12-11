@@ -3,7 +3,7 @@
     "PreInvocation": [
       {
         "type": "command",
-        "command": "python3 hooks/PreInvocation-copia-coview.py",
+        "command": "cosee hook prompt --harness agents",
         "timeout": 5
       }
     ]

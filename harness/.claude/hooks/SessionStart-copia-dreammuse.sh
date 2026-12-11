@@ -3,11 +3,10 @@
 # the waking session its newest dream: one header line, then the dream's own words.
 # Nothing else — no frontmatter, no credits, no source acts.
 #
-# WHY (Day 22-25 design, restored Day 124): DreamMuse composes a dream at session
-# end (SessionEnd-copia-dreamstuff.sh); this half delivers it at the next wake so
-# the session starts grounded in what the corpus dreamed, not cold. The original
-# wiring was a LOCAL hook and got reaped by the Day-97 "hooks standardized" kit
-# convergence — kit-shipped now so it converges IN, never out.
+# WHY: DreamMuse composes a dream at session end (SessionEnd-copia-dreamstuff.sh);
+# this half delivers it at the next wake so the session starts grounded in what
+# the corpus dreamed, not cold. It ships in the kit so kit-update keeps it
+# installed.
 #
 # Fail-soft: always exits 0; no dream / no dir / no repo = quiet no-op.
 
@@ -49,8 +48,8 @@ DREAM_DIR="${CLAUDE_PROJECT_DIR:-$PWD}/Copia/Dream"
 [ -d "$DREAM_DIR" ] || exit 0
 
 # Newest dream = last by FILENAME, and the date prefix is what makes that work.
-# Two shapes are in play: the current 20260822-i-wake-to-the-whispers.md and the
-# retired 2026-08-20-dreammuse-v0.md. Both are globbed so the back-catalogue stays
+# Two shapes are in play: the current YYYYMMDD-<slug>.md and the retired
+# YYYY-MM-DD-<slug>.md. Both are globbed so the back-catalogue stays
 # readable; they sort correctly against each other by accident of ASCII ('-' < '0',
 # so every dashed name sorts before every compact one — and compact names are only
 # ever NEWER, so the newest still wins). stdout carries whichever patterns matched;
@@ -60,14 +59,14 @@ LATEST="$(ls "$DREAM_DIR"/[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]-*.md \
              2>/dev/null | sort | tail -1)"
 [ -n "$LATEST" ] && [ -f "$LATEST" ] || exit 0
 
-# Deliver the dream ITSELF and nothing else (Rob, Day 158). The file is a
+# Deliver the dream ITSELF and nothing else (per goodlux). The file is a
 # document — frontmatter, credits line, three source acts with image filenames and
 # top-K token norms — and this hook used to `cat` the whole thing, so two thirds of
 # what reached a waking mind was lab instrumentation. Only the narrative goes now.
 #
 # stderr is NOT silenced: a malformed dream must be findable in the session log. A
-# hook that fails into /dev/null looks exactly like a hook that never fired (the
-# share-hook lesson, Day 157). stdout stays clean — only the dream is printed there.
+# hook that fails into /dev/null looks exactly like a hook that never fired.
+# stdout stays clean — only the dream is printed there.
 python3 - "$LATEST" <<'PY'
 import re
 import sys

@@ -3,6 +3,8 @@
 
 When an agent turn ends with `>> ... <<` chevrons in its output, this hook extracts
 them from the transcript JSONL and enqueues them via `coquette`.
+
+Opt-in: it does nothing unless COPIA_CHEVRON=1 is set in the environment.
 """
 import json
 import os
@@ -25,6 +27,9 @@ def find_copia_repo(project_dir: Path) -> Path | None:
     return None
 
 def main():
+    if os.environ.get("COPIA_CHEVRON") != "1":
+        print(json.dumps({}))
+        return
     try:
         payload = json.load(sys.stdin)
     except Exception:
