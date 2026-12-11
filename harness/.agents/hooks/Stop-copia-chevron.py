@@ -18,6 +18,7 @@ CHEVRON_RE = re.compile(r">>([\s\S]*?)<<")
 def find_copia_repo(project_dir: Path) -> Path | None:
     candidates = [
         project_dir / ".." / "copia",
+        Path.home() / "repos" / "subtexture-org" / "copia",
         Path.home() / "repos" / "repolex-ai" / "copia",
         Path.home() / "repos" / "copia",
     ]
